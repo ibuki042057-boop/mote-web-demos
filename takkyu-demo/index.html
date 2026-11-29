@@ -1,40 +1,150 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>卓球HOUSEアラキ｜ご提案用デモ</title><style>
-:root{--ink:#262626;--paper:#ffffff;--panel:#f5f5f5;--line:#d6d6d6;--muted:#595959}
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>卓球HOUSEアラキ｜ご提案用デモ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--ink:#1e1e2e;--paper:#faf8fc;--panel:#eeeaf4;--line:#d0c8da;--muted:#5e5470;--accent:#b22830;--dark:#141018}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.85;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.9;-webkit-text-size-adjust:100%;overflow-wrap:anywhere}
+img{display:block;max-width:100%}
 a{color:inherit}
-.notice{background:var(--panel);padding:10px 20px;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line)}
-.wrap{max-width:760px;margin:0 auto;padding:0 20px}
-header{padding:32px 0 24px;border-bottom:1px solid var(--line)}
-header .name{font-size:22px;font-weight:700;letter-spacing:.02em}
-header .sub{font-size:13px;color:var(--muted);margin-top:8px}
-main{padding:8px 0 24px}
-section{padding:28px 0;border-bottom:1px solid var(--line)}
-section:last-of-type{border-bottom:0}
-h2{font-size:19px;font-weight:700;line-height:1.5;margin:0 0 14px}
-h3{font-size:16px;font-weight:700;margin:0 0 6px}
-p{margin:0 0 14px;font-size:16px}
-.muted{color:var(--muted);font-size:13px}
-ul{margin:0 0 14px;padding-left:1.2em}
-li{margin:4px 0;font-size:16px}
+.notice{background:var(--dark);color:#b8aec8;padding:9px 20px;font-size:12.5px;text-align:center;letter-spacing:.04em}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(250,248,252,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:1080px;margin:0 auto;padding:12px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.topbar .shop{font-family:"Noto Serif JP",serif;font-weight:700;font-size:17px;letter-spacing:.08em}
+.topbar .tel{font-size:14px;text-decoration:none;border:1px solid var(--ink);padding:5px 14px;border-radius:999px;white-space:nowrap;transition:background .25s,color .25s}
+.topbar .tel:hover{background:var(--ink);color:var(--paper)}
+.hero{position:relative;background:var(--dark);min-height:88svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:hero-zoom 20s ease-out forwards}
+@keyframes hero-zoom{from{transform:scale(1)}to{transform:scale(1.06)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,8,14,.82) 0%,rgba(10,8,14,.30) 45%,rgba(10,8,14,.15) 100%)}
+.hero-in{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:56px 24px 64px;width:100%}
+.hero .en{letter-spacing:.42em;font-size:12px;font-weight:500;margin:0 0 18px;text-transform:uppercase}
+.hero h1{font-family:"Noto Serif JP",serif;font-size:clamp(34px,7vw,64px);font-weight:900;line-height:1.25;margin:0 0 16px;letter-spacing:.04em}
+.hero .lead{font-size:clamp(15px,2.4vw,18px);max-width:34em;margin:0;line-height:2}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.en-label{letter-spacing:.38em;font-size:11.5px;color:var(--accent);font-weight:700;text-transform:uppercase;margin:0 0 14px}
+h2{font-family:"Noto Serif JP",serif;font-size:clamp(26px,4.4vw,38px);font-weight:700;line-height:1.5;margin:0 0 22px;letter-spacing:.03em}
+.lead-p{font-size:16.5px;max-width:40em;margin:0 0 18px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split img{width:100%;height:100%;object-fit:cover;border-radius:4px;aspect-ratio:4/3}
+.band{background:var(--panel)}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.feature{border-top:2px solid var(--ink);padding-top:18px;transition:transform .25s}
+.feature:hover{transform:translateY(-4px)}
+.feature .fen{letter-spacing:.3em;font-size:11px;color:var(--muted);text-transform:uppercase;margin:0 0 8px}
+.feature h3{font-family:"Noto Serif JP",serif;font-size:19px;margin:0 0 8px}
+.feature p{font-size:14.5px;margin:0;color:#38344a}
+.tastes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.taste{background:#fff;border:1px solid var(--line);border-radius:4px;padding:22px 18px;text-align:center;transition:transform .25s,box-shadow .25s}
+.taste:hover{transform:translateY(-4px);box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.taste .ten{letter-spacing:.26em;font-size:10.5px;color:var(--muted);text-transform:uppercase;margin:0 0 6px}
+.taste h3{font-family:"Noto Serif JP",serif;font-size:18px;margin:0 0 6px}
+.taste p{font-size:13px;margin:0;color:#38344a}
+.info-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:start}
 .dl{margin:0}
-.dl div{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
-.dl div:last-child{border-bottom:0}
-.dl dt{flex:0 0 7.5em;color:var(--muted);margin:0}
+.dl div{display:flex;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.dl dt{flex:0 0 6.5em;color:var(--muted);margin:0}
 .dl dd{margin:0}
-.notes{list-style:none;padding:0;margin:0}
-.notes li{font-size:13px;color:var(--muted);border-left:3px solid var(--line);padding:4px 0 4px 14px;margin:0 0 10px}
-footer{padding:24px 0 48px;font-size:13px;color:var(--muted);line-height:1.8}
-a:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-@media(max-width:600px){.dl div{display:block}.dl dt{margin-bottom:2px}}
-
-h1.name{margin:0;line-height:1.5}body{overflow-wrap:anywhere}footer p{font-size:13px;margin:0 0 6px}
+.big-tel{font-family:"Noto Serif JP",serif;font-size:clamp(28px,5vw,40px);font-weight:700;letter-spacing:.04em;margin:6px 0 4px}
+footer{background:var(--dark);color:#9a90aa;padding:44px 0 56px;font-size:13px;line-height:1.9}
+footer .wrap p{margin:0 0 6px}
+footer .fname{font-family:"Noto Serif JP",serif;color:#d4ccdf;font-size:16px;letter-spacing:.08em;margin-bottom:12px}
+.js .reveal{opacity:0;transform:translateY(32px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.is-visible{opacity:1;transform:none}
+@media(max-width:760px){
+ .split,.info-grid{grid-template-columns:1fr}
+ .features{grid-template-columns:1fr}
+ .tastes{grid-template-columns:1fr}
+ section{padding:60px 0}
+ .hero{min-height:76svh}
+}
 </style></head>
-<body><div class="wrap"><header><h1 class="name">卓球HOUSEアラキ</h1></header>
-<main><section><h2>卓球用品</h2><p>卓球競技用具全般を取り扱っています。</p></section>
-<section><h2>専用練習場・卓球教室</h2><p>専用練習場と卓球教室を備えています。</p></section>
-<section><h2>オリジナルグッズ</h2><p>手作りのオリジナルグッズも取り扱っています。</p></section>
-<section><h2>所在地</h2><p>苫小牧市明野新町1-4-2</p></section></main>
-<footer><p>ご提案用のデモページです</p><p>制作：Mote。公式サイト・受付窓口ではありません。</p><p>企業紹介資料（tbsn146.pdf）等の公開情報に基づく構成です。最新の営業状況・サービス内容は事業者の公式案内をご確認ください。</p></footer>
-</div></body></html>
+<body>
+<div class="notice">Moteによる非公式の提案デモです。公式サイトではありません。ご来店・お問い合わせは公式の窓口をご利用ください。</div>
+<div class="topbar"><div class="topbar-in"><span class="shop">卓球HOUSEアラキ</span><a class="tel" href="tel:0144572215">お問い合わせ 0144-57-2215</a></div></div>
+
+<div class="hero">
+<img class="bg" src="img/hero.jpg" alt="卓球台が並ぶ練習場">
+<div class="hero-in">
+<p class="en">Takkyu House Araki — Tomakomai</p>
+<h1>卓球HOUSEアラキ</h1>
+<p class="lead">苫小牧の卓球専門店。用具の販売から練習場・卓球教室まで、卓球のことなら何でもそろう専門ショップです。</p>
+</div>
+</div>
+
+<section>
+<div class="wrap">
+<p class="en-label reveal">About</p>
+<h2 class="reveal">卓球のことなら、<br>アラキへ。</h2>
+<div class="split">
+<div class="reveal">
+<p class="lead-p">卓球HOUSEアラキは、苫小牧市明野新町にある卓球用品の専門店です。ラケット・ラバーをはじめとする卓球用具全般を取り扱い、国内外のメーカー品を幅広くそろえています。</p>
+<p class="lead-p">バタフライ特別会員店として、最新の用具からアドバイスまで専門店ならではの対応が強みです。用具の購入だけでなく、練習場や卓球教室も備えています。</p>
+</div>
+<img class="reveal" src="img/a.jpg" alt="ラケットとラバーが並ぶショップ棚">
+</div>
+<div class="features">
+<div class="feature reveal"><p class="fen">Pro Shop</p><h3>卓球用品の専門店</h3><p>ラケット・ラバー・シューズ・ウェアなど卓球用具全般を取り扱い。国内外のメーカー品をそろえています。</p></div>
+<div class="feature reveal"><p class="fen">Practice</p><h3>練習場</h3><p>店内2階に練習場を備え、個人練習や仲間との打ち合いに利用できます。</p></div>
+<div class="feature reveal"><p class="fen">Lesson</p><h3>卓球教室</h3><p>初心者からレベルアップを目指す方まで、卓球教室を開講しています。</p></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<p class="en-label reveal">Products</p>
+<h2 class="reveal">取り扱い商品</h2>
+<div class="split">
+<img class="reveal" src="img/b.jpg" alt="さまざまな卓球ラケットのディスプレイ">
+<div class="reveal">
+<p class="lead-p">バタフライ特別会員店として、バタフライ製品をはじめ国内主要メーカーの最新ラケット・ラバーを常時取りそろえています。</p>
+<p class="lead-p">海外メーカーの用具も取り扱い、競技者から愛好家まで幅広いニーズに対応。手作りのオリジナルラケット型グッズも人気の一品です。</p>
+</div>
+</div>
+<div class="tastes">
+<div class="taste reveal"><p class="ten">Rackets</p><h3>ラケット</h3><p>各メーカーの最新モデルから定番まで</p></div>
+<div class="taste reveal"><p class="ten">Rubbers</p><h3>ラバー</h3><p>裏ソフト・表ソフト・粒高など各種</p></div>
+<div class="taste reveal"><p class="ten">Original</p><h3>オリジナルグッズ</h3><p>手作りのラケット型グッズほか</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<p class="en-label reveal">Information</p>
+<h2 class="reveal">店舗情報・お問い合わせ</h2>
+<div class="info-grid">
+<dl class="dl reveal">
+<div><dt>店名</dt><dd>卓球HOUSEアラキ</dd></div>
+<div><dt>住所</dt><dd>北海道苫小牧市明野新町1丁目4-2</dd></div>
+<div><dt>営業時間</dt><dd>10:00～19:00</dd></div>
+<div><dt>定休日</dt><dd>月曜日</dd></div>
+<div><dt>アクセス</dt><dd>バス停「操車場前」より徒歩2分</dd></div>
+<div><dt>駐車場</dt><dd>あり</dd></div>
+</dl>
+<div class="reveal">
+<p class="en-label" style="margin-bottom:6px">Contact</p>
+<p style="margin:0;font-size:14.5px">ご来店・お問い合わせはお電話で</p>
+<p class="big-tel">0144-57-2215</p>
+<p style="margin:0;font-size:13.5px;color:var(--muted)">用具のご相談、練習場・教室のお問い合わせなど<br>お気軽にどうぞ。</p>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<p class="fname">卓球HOUSEアラキ｜ご提案用デモ</p>
+<p>制作：Mote。本ページは提案用のデモで、公式サイト・受付窓口ではありません。</p>
+<p>写真・イラストはイメージです（実際の店舗・商品の写真ではありません）。店舗情報は公開情報に基づきます（2026年11月27日確認）。</p>
+</div>
+</footer>
+<script>
+(function(){var o=new IntersectionObserver(function(ee){ee.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-visible');o.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});document.querySelectorAll('.reveal').forEach(function(el){o.observe(el)})})();
+</script>
+</body></html>
