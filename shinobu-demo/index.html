@@ -1,39 +1,160 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>有限会社志のぶ｜ご提案用デモ</title><style>
-:root{--ink:#262626;--paper:#ffffff;--panel:#f5f5f5;--line:#d6d6d6;--muted:#595959}
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>志のぶグループ｜ご提案用デモ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1a1512;--paper:#faf8f5;--panel:#f0ebe4;--line:#ddd2c2;--muted:#6e6358;--accent:#a63a2d;--dark:#151210}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.85;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.9;-webkit-text-size-adjust:100%;overflow-wrap:anywhere}
+img{display:block;max-width:100%}
 a{color:inherit}
-.notice{background:var(--panel);padding:10px 20px;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line)}
-.wrap{max-width:760px;margin:0 auto;padding:0 20px}
-header{padding:32px 0 24px;border-bottom:1px solid var(--line)}
-header .name{font-size:22px;font-weight:700;letter-spacing:.02em}
-header .sub{font-size:13px;color:var(--muted);margin-top:8px}
-main{padding:8px 0 24px}
-section{padding:28px 0;border-bottom:1px solid var(--line)}
-section:last-of-type{border-bottom:0}
-h2{font-size:19px;font-weight:700;line-height:1.5;margin:0 0 14px}
-h3{font-size:16px;font-weight:700;margin:0 0 6px}
-p{margin:0 0 14px;font-size:16px}
-.muted{color:var(--muted);font-size:13px}
-ul{margin:0 0 14px;padding-left:1.2em}
-li{margin:4px 0;font-size:16px}
+.notice{background:var(--dark);color:#ddd2c2;padding:9px 20px;font-size:12.5px;text-align:center;letter-spacing:.04em}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(250,248,245,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:1080px;margin:0 auto;padding:12px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.topbar .shop{font-family:"Noto Serif JP",serif;font-weight:700;font-size:17px;letter-spacing:.08em}
+.topbar .tel{font-size:14px;text-decoration:none;border:1px solid var(--ink);padding:5px 14px;border-radius:999px;white-space:nowrap;transition:background .3s,color .3s}
+.topbar .tel:hover{background:var(--ink);color:#fff}
+.hero{position:relative;background:var(--dark);min-height:88svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:heroZoom 18s ease-out forwards}
+@keyframes heroZoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,8,6,.82) 0%,rgba(10,8,6,.3) 45%,rgba(10,8,6,.12) 100%)}
+.hero-in{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:56px 24px 64px;width:100%}
+.hero .en{letter-spacing:.42em;font-size:12px;font-weight:500;margin:0 0 18px;text-transform:uppercase}
+.hero h1{font-family:"Noto Serif JP",serif;font-size:clamp(38px,7.2vw,68px);font-weight:900;line-height:1.25;margin:0 0 16px;letter-spacing:.04em}
+.hero .lead{font-size:clamp(15px,2.4vw,18px);max-width:34em;margin:0;line-height:2}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.en-label{letter-spacing:.38em;font-size:11.5px;color:var(--accent);font-weight:700;text-transform:uppercase;margin:0 0 14px}
+h2{font-family:"Noto Serif JP",serif;font-size:clamp(26px,4.4vw,38px);font-weight:700;line-height:1.5;margin:0 0 22px;letter-spacing:.03em}
+.lead-p{font-size:16.5px;max-width:40em;margin:0 0 18px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split img{width:100%;height:100%;object-fit:cover;border-radius:4px;aspect-ratio:4/3;transition:transform .5s ease}
+.split img:hover{transform:scale(1.03)}
+.band{background:var(--panel)}
+.shops{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.shop-card{border-top:2px solid var(--ink);padding-top:18px}
+.shop-card .fen{letter-spacing:.3em;font-size:11px;color:var(--muted);text-transform:uppercase;margin:0 0 8px}
+.shop-card h3{font-family:"Noto Serif JP",serif;font-size:19px;margin:0 0 8px}
+.shop-card p{font-size:14.5px;margin:0 0 6px;color:#3a332c}
+.shop-card .meta{font-size:13px;color:var(--muted);margin:0}
+.info-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:start}
 .dl{margin:0}
-.dl div{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
-.dl div:last-child{border-bottom:0}
-.dl dt{flex:0 0 7.5em;color:var(--muted);margin:0}
+.dl div{display:flex;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.dl dt{flex:0 0 6.5em;color:var(--muted);margin:0}
 .dl dd{margin:0}
-.notes{list-style:none;padding:0;margin:0}
-.notes li{font-size:13px;color:var(--muted);border-left:3px solid var(--line);padding:4px 0 4px 14px;margin:0 0 10px}
-footer{padding:24px 0 48px;font-size:13px;color:var(--muted);line-height:1.8}
-a:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-@media(max-width:600px){.dl div{display:block}.dl dt{margin-bottom:2px}}
-
-h1.name{margin:0;line-height:1.5}body{overflow-wrap:anywhere}footer p{font-size:13px;margin:0 0 6px}
+.big-tel{font-family:"Noto Serif JP",serif;font-size:clamp(28px,5vw,40px);font-weight:700;letter-spacing:.04em;margin:6px 0 4px}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:13px 30px;font-size:15px;text-decoration:none;border-radius:999px;margin-top:14px;letter-spacing:.06em;transition:background .3s}
+.btn:hover{background:var(--accent)}
+footer{background:var(--dark);color:#b8ad9f;padding:44px 0 56px;font-size:13px;line-height:1.9}
+footer .wrap p{margin:0 0 6px}
+footer .fname{font-family:"Noto Serif JP",serif;color:#e8dfd4;font-size:16px;letter-spacing:.08em;margin-bottom:12px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:760px){
+ .split,.info-grid{grid-template-columns:1fr}
+ .shops{grid-template-columns:1fr}
+ section{padding:60px 0}
+ .hero{min-height:76svh}
+}
 </style></head>
-<body><div class="wrap"><header><h1 class="name">有限会社志のぶ</h1></header>
-<main><section><h2>飲食事業</h2><p>企業紹介資料には、海鮮料理・炭焼き居酒屋「鳥亭」、海鮮茶屋「海陽」、日本料理「ふくまる」が紹介されています。</p></section>
-<section><h2>不動産管理</h2><p>飲食事業のほか、不動産管理業も手がけています。</p></section>
-<section><h2>所在地</h2><p>苫小牧市錦町2-4-3</p></section></main>
-<footer><p>ご提案用のデモページです</p><p>制作：Mote。公式サイト・受付窓口ではありません。</p><p>企業紹介資料（tbsn129.pdf）等の公開情報に基づく構成です。最新の営業状況・サービス内容は事業者の公式案内をご確認ください。</p></footer>
-</div></body></html>
+<body>
+<div class="notice">Moteによる非公式の提案デモです。公式サイトではありません。ご予約・お問い合わせは各店舗に直接ご連絡ください。</div>
+<div class="topbar"><div class="topbar-in"><span class="shop">志のぶグループ</span><a class="tel" href="tel:0120918489">0120-918-489</a></div></div>
+
+<div class="hero">
+<img class="bg" src="img/hero.jpg" alt="暖かい光が灯る居酒屋の入り口">
+<div class="hero-in">
+<p class="en">Shinobu Group — Tomakomai</p>
+<h1>志のぶ<br>グループ</h1>
+<p class="lead">苫小牧駅そば、錦町の同じビルに居酒屋・海鮮料理・日本料理の3つの味。宴会・個室もお任せください。</p>
+</div>
+</div>
+
+<section>
+<div class="wrap">
+<div class="reveal">
+<p class="en-label">About</p>
+<h2>ひとつのビルに、<br>三つの味わい。</h2>
+</div>
+<div class="split">
+<div class="reveal">
+<p class="lead-p">志のぶグループは、苫小牧市錦町で居酒屋「鳥亭」、海鮮料理「海陽」、日本料理「ふくまる」の3店舗を運営する飲食グループです。</p>
+<p class="lead-p">JR苫小牧駅から徒歩約10分。同じビルの中に異なる業態の店舗が集まり、宴会や団体利用にも柔軟に対応。ご人数やご予算に合わせてお店をお選びいただけます。</p>
+</div>
+<img class="reveal" src="img/a.jpg" alt="炭火で焼く串焼き">
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<div class="reveal">
+<p class="en-label">Restaurants</p>
+<h2>個性豊かな3店舗</h2>
+</div>
+<div class="split reveal">
+<img src="img/b.jpg" alt="新鮮な海鮮の盛り合わせ">
+<div>
+<p class="lead-p">創作串焼きの「鳥亭」は200席の大空間で宴会にも対応。旬の魚介を全室個室で楽しむ「海陽」。とらふぐと和食の「ふくまる」は最大90名の大宴会にも。</p>
+<p class="lead-p">宴会パックプランもご用意しています。ご予約はお電話で。</p>
+</div>
+</div>
+<div class="shops">
+<div class="shop-card reveal">
+<p class="fen">Izakaya</p>
+<h3>鳥亭</h3>
+<p>創作串焼き・炭焼き・海鮮料理の居酒屋。個室・座敷あり。</p>
+<p class="meta">200席（宴会最大80名）<br>月〜木 17:00〜24:00 / 金土祝前 17:00〜25:00<br>日曜定休 / TEL 0144-33-9169</p>
+</div>
+<div class="shop-card reveal">
+<p class="fen">Seafood</p>
+<h3>海陽</h3>
+<p>旬の新鮮な魚介を使った刺身・寿司・会席料理。全室個室。</p>
+<p class="meta">70席（宴会最大30名）<br>月〜土 17:00〜24:00<br>日曜・祝日定休 / TEL 0144-33-3700</p>
+</div>
+<div class="shop-card reveal">
+<p class="fen">Japanese</p>
+<h3>ふくまる</h3>
+<p>とらふぐ料理と和食。和室の落ち着いた空間で、個室もご利用可能。</p>
+<p class="meta">120席（宴会最大90名）<br>月〜土 17:00〜23:00<br>日曜・祝日定休 / TEL 0144-35-5657</p>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="reveal">
+<p class="en-label">Information</p>
+<h2>アクセス・ご予約</h2>
+</div>
+<div class="info-grid reveal">
+<dl class="dl">
+<div><dt>グループ名</dt><dd>志のぶグループ（有限会社志のぶ）</dd></div>
+<div><dt>住所</dt><dd>〒053-0023 北海道苫小牧市錦町2丁目4-3</dd></div>
+<div><dt>アクセス</dt><dd>JR室蘭本線 苫小牧駅より徒歩約10分</dd></div>
+<div><dt>店舗</dt><dd>鳥亭（居酒屋）・海陽（海鮮料理）・ふくまる（日本料理）</dd></div>
+<div><dt>定休日</dt><dd>各店舗は日曜定休（詳しくは各店舗へ）</dd></div>
+</dl>
+<div>
+<p class="en-label" style="margin-bottom:6px">Reservation</p>
+<p style="margin:0;font-size:14.5px">ご予約・お問い合わせはお電話で</p>
+<p class="big-tel">0120-918-489</p>
+<p style="margin:0;font-size:13.5px;color:var(--muted)">受付 9:00〜17:00（17時以降は各店舗へ直接）<br>一般回線: 0144-32-9241</p>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<p class="fname">志のぶグループ｜ご提案用デモ</p>
+<p>制作：Mote。本ページは提案用のデモで、公式サイト・受付窓口ではありません。</p>
+<p>写真・イラストはイメージです（実際の店舗・料理の写真ではありません）。店舗情報は公式サイト等の公開情報に基づきます（2026年11月27日確認）。</p>
+</div>
+</footer>
+<script>
+(function(){var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver'in window)){els.forEach(function(e){e.classList.add('visible')});return}var io=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('visible');io.unobserve(entry.target)}})},{threshold:0.15,rootMargin:'0px 0px -40px 0px'});els.forEach(function(e){io.observe(e)})})();
+</script>
+</body></html>
