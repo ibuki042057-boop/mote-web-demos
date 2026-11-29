@@ -1,39 +1,163 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>共信建設株式会社｜ご提案用デモ</title><style>
-:root{--ink:#262626;--paper:#ffffff;--panel:#f5f5f5;--line:#d6d6d6;--muted:#595959}
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>共信建設株式会社｜ご提案用デモ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--ink:#1e2430;--paper:#f5f7fa;--panel:#e8ecf2;--line:#c5cdd8;--muted:#556070;--accent:#1a5276;--dark:#111820}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.85;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.9;-webkit-text-size-adjust:100%;overflow-wrap:anywhere}
+img{display:block;max-width:100%}
 a{color:inherit}
-.notice{background:var(--panel);padding:10px 20px;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line)}
-.wrap{max-width:760px;margin:0 auto;padding:0 20px}
-header{padding:32px 0 24px;border-bottom:1px solid var(--line)}
-header .name{font-size:22px;font-weight:700;letter-spacing:.02em}
-header .sub{font-size:13px;color:var(--muted);margin-top:8px}
-main{padding:8px 0 24px}
-section{padding:28px 0;border-bottom:1px solid var(--line)}
-section:last-of-type{border-bottom:0}
-h2{font-size:19px;font-weight:700;line-height:1.5;margin:0 0 14px}
-h3{font-size:16px;font-weight:700;margin:0 0 6px}
-p{margin:0 0 14px;font-size:16px}
-.muted{color:var(--muted);font-size:13px}
-ul{margin:0 0 14px;padding-left:1.2em}
-li{margin:4px 0;font-size:16px}
+.notice{background:var(--dark);color:#b8c4d4;padding:9px 20px;font-size:12.5px;text-align:center;letter-spacing:.04em}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(245,247,250,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:1080px;margin:0 auto;padding:12px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.topbar .shop{font-family:"Noto Serif JP",serif;font-weight:700;font-size:17px;letter-spacing:.08em}
+.topbar .tel{font-size:14px;text-decoration:none;border:1px solid var(--ink);padding:5px 14px;border-radius:999px;white-space:nowrap;transition:background .25s,color .25s}
+.topbar .tel:hover{background:var(--ink);color:var(--paper)}
+.hero{position:relative;background:var(--dark);min-height:88svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:hero-zoom 20s ease-out forwards}
+@keyframes hero-zoom{from{transform:scale(1)}to{transform:scale(1.06)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,14,20,.82) 0%,rgba(10,14,20,.30) 45%,rgba(10,14,20,.15) 100%)}
+.hero-in{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:56px 24px 64px;width:100%}
+.hero .en{letter-spacing:.42em;font-size:12px;font-weight:500;margin:0 0 18px;text-transform:uppercase}
+.hero h1{font-family:"Noto Serif JP",serif;font-size:clamp(34px,7vw,64px);font-weight:900;line-height:1.25;margin:0 0 16px;letter-spacing:.04em}
+.hero .lead{font-size:clamp(15px,2.4vw,18px);max-width:36em;margin:0;line-height:2}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.en-label{letter-spacing:.38em;font-size:11.5px;color:var(--accent);font-weight:700;text-transform:uppercase;margin:0 0 14px}
+h2{font-family:"Noto Serif JP",serif;font-size:clamp(26px,4.4vw,38px);font-weight:700;line-height:1.5;margin:0 0 22px;letter-spacing:.03em}
+.lead-p{font-size:16.5px;max-width:40em;margin:0 0 18px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split img{width:100%;height:100%;object-fit:cover;border-radius:4px;aspect-ratio:4/3}
+.band{background:var(--panel)}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.feature{border-top:2px solid var(--ink);padding-top:18px;transition:transform .25s}
+.feature:hover{transform:translateY(-4px)}
+.feature .fen{letter-spacing:.3em;font-size:11px;color:var(--muted);text-transform:uppercase;margin:0 0 8px}
+.feature h3{font-family:"Noto Serif JP",serif;font-size:19px;margin:0 0 8px}
+.feature p{font-size:14.5px;margin:0;color:#3a4250}
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:34px}
+.service-card{background:#fff;border:1px solid var(--line);border-radius:4px;padding:28px 24px;transition:transform .25s,box-shadow .25s}
+.service-card:hover{transform:translateY(-4px);box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.service-card .sen{letter-spacing:.26em;font-size:10.5px;color:var(--muted);text-transform:uppercase;margin:0 0 8px}
+.service-card h3{font-family:"Noto Serif JP",serif;font-size:20px;margin:0 0 10px}
+.service-card p{font-size:14px;margin:0;color:#3a4250}
+.info-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:start}
 .dl{margin:0}
-.dl div{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
-.dl div:last-child{border-bottom:0}
-.dl dt{flex:0 0 7.5em;color:var(--muted);margin:0}
+.dl div{display:flex;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.dl dt{flex:0 0 7em;color:var(--muted);margin:0}
 .dl dd{margin:0}
-.notes{list-style:none;padding:0;margin:0}
-.notes li{font-size:13px;color:var(--muted);border-left:3px solid var(--line);padding:4px 0 4px 14px;margin:0 0 10px}
-footer{padding:24px 0 48px;font-size:13px;color:var(--muted);line-height:1.8}
-a:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-@media(max-width:600px){.dl div{display:block}.dl dt{margin-bottom:2px}}
-
-h1.name{margin:0;line-height:1.5}body{overflow-wrap:anywhere}footer p{font-size:13px;margin:0 0 6px}
+.big-tel{font-family:"Noto Serif JP",serif;font-size:clamp(28px,5vw,40px);font-weight:700;letter-spacing:.04em;margin:6px 0 4px}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:13px 30px;font-size:15px;text-decoration:none;border-radius:999px;margin-top:14px;letter-spacing:.06em;transition:opacity .25s}
+.btn:hover{opacity:.8}
+footer{background:var(--dark);color:#9eaab8;padding:44px 0 56px;font-size:13px;line-height:1.9}
+footer .wrap p{margin:0 0 6px}
+footer .fname{font-family:"Noto Serif JP",serif;color:#d0dae6;font-size:16px;letter-spacing:.08em;margin-bottom:12px}
+.js .reveal{opacity:0;transform:translateY(32px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.is-visible{opacity:1;transform:none}
+@media(max-width:760px){
+ .split,.info-grid{grid-template-columns:1fr}
+ .features{grid-template-columns:1fr}
+ .services{grid-template-columns:1fr}
+ section{padding:60px 0}
+ .hero{min-height:76svh}
+}
 </style></head>
-<body><div class="wrap"><header><h1 class="name">共信建設株式会社</h1></header>
-<main><section><h2>処分場・リサイクルプラント</h2><p>産業廃棄物安定型処分場と社台リサイクルプラントを運営しています。</p></section>
-<section><h2>資源の販売・解体</h2><p>再生砂利と木質燃料の販売、解体業を手がけています。</p></section>
-<section><h2>所在地</h2><p>苫小牧市有明町2丁目7番13号</p></section></main>
-<footer><p>ご提案用のデモページです</p><p>制作：Mote。公式サイト・受付窓口ではありません。</p><p>企業紹介資料（tbsn249.pdf）等の公開情報に基づく構成です。最新の営業状況・サービス内容は事業者の公式案内をご確認ください。</p></footer>
-</div></body></html>
+<body>
+<div class="notice">Moteによる非公式の提案デモです。公式サイトではありません。お問い合わせは公式の窓口をご利用ください。</div>
+<div class="topbar"><div class="topbar-in"><span class="shop">共信建設株式会社</span><a class="tel" href="tel:0144731999">お問い合わせ 0144-73-1999</a></div></div>
+
+<div class="hero">
+<img class="bg" src="img/hero.jpg" alt="建設現場で稼働する重機">
+<div class="hero-in">
+<p class="en">Kyoshin Construction Co., Ltd.</p>
+<h1>共信建設株式会社</h1>
+<p class="lead">土木工事から産業廃棄物の適正処理まで。苫小牧を拠点に、地域のインフラと環境を支える建設会社です。</p>
+</div>
+</div>
+
+<section>
+<div class="wrap">
+<p class="en-label reveal">About</p>
+<h2 class="reveal">地域の基盤を、<br>つくり、守る。</h2>
+<div class="split">
+<div class="reveal">
+<p class="lead-p">共信建設株式会社は、苫小牧市有明町に本社を置く建設会社です。土木工事・とび土工工事を中心に、産業廃棄物の収集運搬・中間処理・最終処分まで幅広く手がけています。</p>
+<p class="lead-p">河川工事、橋梁工事、下水道管埋設、治山工事など、地域のインフラ整備に携わるとともに、解体工事で発生する廃棄物の適正処理にも取り組んでいます。</p>
+</div>
+<img class="reveal" src="img/a.jpg" alt="重機が並ぶ建設ヤード">
+</div>
+<div class="features">
+<div class="feature reveal"><p class="fen">Civil Works</p><h3>土木工事</h3><p>河川・橋梁・下水道・治山など、地域の社会基盤を支える各種土木工事を手がけています。</p></div>
+<div class="feature reveal"><p class="fen">Waste Management</p><h3>産業廃棄物処理</h3><p>収集運搬から中間処理・最終処分まで、北海道の許可を受けた適正処理体制を整えています。</p></div>
+<div class="feature reveal"><p class="fen">Demolition</p><h3>解体工事</h3><p>建築物の解体から廃棄物の分別・処理まで、一貫して対応いたします。</p></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<p class="en-label reveal">Services</p>
+<h2 class="reveal">事業案内</h2>
+<div class="services">
+<div class="service-card reveal">
+<p class="sen">Construction</p>
+<h3>土木・とび土工工事</h3>
+<p>河川工事、橋梁工事、下水道管埋設工事、治山工事、土地造成工事など。北海道知事許可（第602905号）を取得し、幅広い土木工事に対応しています。</p>
+</div>
+<div class="service-card reveal">
+<p class="sen">Waste Disposal</p>
+<h3>産業廃棄物の処理</h3>
+<p>安定型最終処分場の運営と、がれき類・木くず・廃プラスチック等の中間処理・最終処分を行っています。収集運搬（積替えを含む）にも対応。</p>
+</div>
+<div class="service-card reveal">
+<p class="sen">Demolition</p>
+<h3>解体工事</h3>
+<p>建築物・構造物の解体工事を実施。発生する廃棄物は自社の処理体制で適正に分別・処理します。</p>
+</div>
+<div class="service-card reveal">
+<p class="sen">Recycling</p>
+<h3>再生資材の販売</h3>
+<p>解体・処理工程で生まれた再生砂利などの再生資材を販売。資源の有効活用に取り組んでいます。</p>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<p class="en-label reveal">Company</p>
+<h2 class="reveal">会社情報・お問い合わせ</h2>
+<div class="info-grid">
+<dl class="dl reveal">
+<div><dt>社名</dt><dd>共信建設株式会社</dd></div>
+<div><dt>代表者</dt><dd>川野 利光</dd></div>
+<div><dt>所在地</dt><dd>〒053-0812 北海道苫小牧市有明町2丁目7番13号</dd></div>
+<div><dt>電話番号</dt><dd>0144-73-1999</dd></div>
+<div><dt>資本金</dt><dd>1,000万円</dd></div>
+<div><dt>建設業許可</dt><dd>北海道知事許可 第602905号（土木・とび土工）</dd></div>
+<div><dt>産廃処理許可</dt><dd>北海道 第00140045990号（処分）<br>北海道 第00110045990号（収集運搬）</dd></div>
+</dl>
+<div class="reveal">
+<p class="en-label" style="margin-bottom:6px">Contact</p>
+<p style="margin:0;font-size:14.5px">お見積り・お問い合わせはお電話で</p>
+<p class="big-tel">0144-73-1999</p>
+<p style="margin:0;font-size:13.5px;color:var(--muted)">土木工事・解体・産廃処理のご相談など<br>お気軽にお問い合わせください。</p>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<p class="fname">共信建設株式会社｜ご提案用デモ</p>
+<p>制作：Mote。本ページは提案用のデモで、公式サイト・受付窓口ではありません。</p>
+<p>写真・イラストはイメージです（実際の店舗・商品の写真ではありません）。会社情報は公開情報に基づきます（2026年11月27日確認）。</p>
+</div>
+</footer>
+<script>
+(function(){var o=new IntersectionObserver(function(ee){ee.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-visible');o.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});document.querySelectorAll('.reveal').forEach(function(el){o.observe(el)})})();
+</script>
+</body></html>
