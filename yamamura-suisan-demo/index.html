@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>株式会社山村水産加工｜噴火湾の海の幸を届ける（非公式デモ）</title>
+<style>
+:root {
+  --ink: #1a2426;
+  --paper: #f7f6f1;
+  --panel: #eceae2;
+  --accent: #2a5e6c;
+  --accent-light: #d4e6eb;
+  --line: #d3d1c6;
+  --muted: #6b726f;
+  --white: #fff;
+  --shadow: 0 2px 20px rgba(0,0,0,.08);
+}
+* { box-sizing: border-box; margin: 0 }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", system-ui, sans-serif;
+  line-height: 1.9;
+  -webkit-text-size-adjust: 100%;
+}
+a { color: var(--accent); }
+img { display: block; max-width: 100%; height: auto; }
+
+/* --- notice bar --- */
+.notice {
+  background: var(--accent);
+  color: var(--white);
+  padding: 10px 20px;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* --- hero --- */
+.hero {
+  position: relative;
+  overflow: hidden;
+  max-height: 520px;
+}
+.hero img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,.12) 0%, rgba(0,0,0,.52) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 40px 28px;
+}
+.hero-title {
+  color: var(--white);
+  font-size: clamp(22px, 5vw, 36px);
+  font-weight: 700;
+  letter-spacing: .04em;
+  line-height: 1.4;
+  text-shadow: 0 1px 6px rgba(0,0,0,.35);
+}
+.hero-sub {
+  color: rgba(255,255,255,.85);
+  font-size: clamp(13px, 2.5vw, 16px);
+  margin-top: 8px;
+  text-shadow: 0 1px 4px rgba(0,0,0,.3);
+}
+
+/* --- layout --- */
+.wrap { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+section { padding: 48px 0; }
+.section-border { border-bottom: 1px solid var(--line); }
+
+/* --- headings --- */
+h2 {
+  font-size: clamp(18px, 3.5vw, 24px);
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0 0 20px;
+  letter-spacing: .02em;
+}
+h3 {
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 8px;
+  color: var(--accent);
+}
+p { margin: 0 0 16px; font-size: 15px; }
+
+/* --- intro --- */
+.intro-text {
+  font-size: 15px;
+  line-height: 2;
+  color: var(--muted);
+  max-width: 600px;
+}
+
+/* --- product cards --- */
+.product-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin: 0 0 24px;
+}
+@media (max-width: 560px) {
+  .product-grid { grid-template-columns: 1fr; }
+}
+.product-card {
+  background: var(--white);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+.product-card .card-body {
+  padding: 20px;
+}
+.product-card h3 {
+  margin: 0 0 8px;
+}
+.product-card p {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.75;
+}
+
+/* --- illust band --- */
+.illust-band {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 40px 0;
+}
+.illust-band img {
+  flex: 0 0 200px;
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: var(--panel);
+}
+.illust-band .band-text {
+  flex: 1;
+}
+@media (max-width: 560px) {
+  .illust-band {
+    flex-direction: column;
+    text-align: center;
+  }
+  .illust-band img {
+    flex: none;
+    width: 160px;
+    height: 160px;
+  }
+}
+
+/* --- scene image --- */
+.scene {
+  margin: 0 0 24px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.scene img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+/* --- info table --- */
+.dl { margin: 0; }
+.dl div {
+  display: flex;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+.dl div:last-child { border-bottom: 0; }
+.dl dt {
+  flex: 0 0 8em;
+  color: var(--muted);
+  font-weight: 600;
+}
+.dl dd { margin: 0; }
+@media (max-width: 560px) {
+  .dl div { display: block; }
+  .dl dt { margin-bottom: 2px; }
+}
+
+/* --- contact box --- */
+.contact-box {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+.contact-box .label {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0 0 4px;
+}
+.contact-box .value {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 16px;
+  word-break: break-all;
+}
+.contact-box .value:last-child { margin-bottom: 0; }
+
+/* --- note --- */
+.note {
+  font-size: 13px;
+  color: var(--muted);
+  border-left: 3px solid var(--accent-light);
+  padding: 6px 0 6px 14px;
+  margin: 0 0 16px;
+}
+
+/* --- footer --- */
+footer {
+  padding: 32px 0 56px;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.9;
+  border-top: 1px solid var(--line);
+}
+footer a { overflow-wrap: anywhere; }
+
+/* --- scroll-linked fade-in (CSS only, progressive enhancement) --- */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  animation: fadeUp .6s ease both;
+  animation-timeline: view();
+  animation-range: entry 0% entry 30%;
+}
+@supports not (animation-timeline: view()) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* --- focus / accessibility --- */
+a:focus-visible, input:focus-visible, button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+</style>
+</head>
+<body>
+
+<div class="notice">
+  Moteが公開情報をもとに作成した非公式の提案デモです。株式会社山村水産加工の公式サイトではありません。
+</div>
+
+<!-- hero -->
+<div class="hero">
+  <img src="img/hero.jpg" alt="噴火湾の朝の海" width="1200" height="520">
+  <div class="hero-overlay">
+    <div class="wrap">
+      <div class="hero-title">株式会社山村水産加工</div>
+      <div class="hero-sub">噴火湾の恵みを、せりから食卓へ ― 北海道伊達市</div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+<main>
+
+<!-- intro -->
+<section class="section-border">
+  <div class="reveal">
+    <p class="intro-text">北海道伊達市で海産物の卸・加工・販売を手がける山村水産加工。日本海と噴火湾を中心に、社長自ら朝のせりで仕入れた素材を、自社の職人が手作業で加工しています。</p>
+  </div>
+</section>
+
+<!-- products -->
+<section class="section-border">
+  <div class="reveal">
+    <h2>取扱品目</h2>
+    <p class="note">ふるさと納税（伊達市）の紹介で確認できた品目です。このほかの品目については直接お問い合わせください。</p>
+  </div>
+  <div class="product-grid reveal">
+    <div class="product-card">
+      <img src="img/a.jpg" alt="バフンウニのイメージ" width="600" height="440">
+      <div class="card-body">
+        <h3>バフンウニ</h3>
+        <p>噴火湾産。塩水パック、ミョウバン不使用。朝7時のせりで仕入れた殻付きウニを、職人が手作業で殻剥き・洗浄しパック詰め。</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="img/b.jpg" alt="ホタテ貝柱のイメージ" width="600" height="440">
+      <div class="card-body">
+        <h3>ホタテ貝柱</h3>
+        <p>噴火湾産、2年貝。手剥き後に電解殺菌海水で洗浄し、-35〜-40℃で急速冷凍（玉冷）。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- illust + approach -->
+<section class="section-border">
+  <div class="illust-band reveal">
+    <img src="img/illust.jpg" alt="海産物加工のイラスト" width="400" height="400">
+    <div class="band-text">
+      <h2>せりから加工まで、一貫体制</h2>
+      <p>仕入れ・加工・出荷を自社で一貫して行うことで、鮮度と品質を管理。飲食店・宿泊施設の仕入担当者の方には、加工状態や規格についてのご相談にも対応しています。</p>
+      <p class="note">ロット・納期・価格など詳細は直接お問い合わせください。</p>
+    </div>
+  </div>
+</section>
+
+<!-- scene photo -->
+<section class="section-border">
+  <div class="reveal">
+    <div class="scene">
+      <img src="img/c.jpg" alt="伊達市の海沿いの風景イメージ" width="1200" height="640">
+    </div>
+    <p style="text-align:center;font-size:14px;color:var(--muted);margin-top:12px;">伊達市 ― 噴火湾に面した穏やかな気候のまち</p>
+  </div>
+</section>
+
+<!-- contact -->
+<section class="section-border">
+  <div class="reveal">
+    <h2>お問い合わせ</h2>
+    <div class="contact-box">
+      <p class="label">メール</p>
+      <p class="value">yamasui_0418@xsj.biglobe.ne.jp</p>
+      <p class="label">電話 / FAX</p>
+      <p class="value">0142-82-6039</p>
+      <p style="font-size:13px;color:var(--muted);margin:12px 0 0;">営業時間・定休日についてもお気軽にお問い合わせください。</p>
+    </div>
+  </div>
+</section>
+
+<!-- company info -->
+<section>
+  <div class="reveal">
+    <h2>会社概要（公開資料より）</h2>
+    <dl class="dl">
+      <div><dt>商号</dt><dd>株式会社山村水産加工</dd></div>
+      <div><dt>本店所在地</dt><dd>〒052-0021 北海道伊達市末永町205-25</dd></div>
+      <div><dt>電話 / FAX</dt><dd>0142-82-6039（共通番号）</dd></div>
+      <div><dt>代表者</dt><dd>山村 貴美恵（代表取締役）</dd></div>
+      <div><dt>創立</dt><dd>平成26年（2014年）4月18日</dd></div>
+      <div><dt>資本金</dt><dd>500万円</dd></div>
+      <div><dt>事業内容</dt><dd>北海道産海産物の卸、加工並びに販売</dd></div>
+      <div><dt>公式サイト</dt><dd><a href="https://systemsupportm.wixsite.com/yamamura-suisankakou" target="_blank" rel="noopener">https://systemsupportm.wixsite.com/yamamura-suisankakou</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  非公式提案デモ ／ 制作：Mote<br>
+  原稿：公開情報（公式サイト会社概要・ふるさとチョイス伊達市特集・gBizINFO）にもとづく。<br>
+  確認日：2026年12月1日。本HTML制作日：2026年12月1日。<br>
+  写真・イラストはイメージです（実際の商品の写真ではありません）。
+</footer>
+</div>
+
+</body>
+</html>
