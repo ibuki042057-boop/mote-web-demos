@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="株式会社黒田商事の非公式提案デモ。登別温泉での乳製品の卸・販売・喫茶田園のご案内を写真と共に整理したページ案です。">
+<title>黒田商事｜登別温泉の乳製品 卸・販売・喫茶｜提案デモ</title>
+<style>
+:root{
+  --ink:#2a1f14;--muted:#7a6e62;--accent:#5a7a3a;--line:#ddd5ca;
+  --soft:#f7f4ef;--paper:#fffcf7;--deep:#1a140c;--warm:#faf8f4;
+  --cream:#f0e8d8;
+  --space:clamp(24px,6vw,80px);--section-gap:clamp(72px,10vw,120px);
+  --radius:12px
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:32px}
+body{background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;font-size:16px;line-height:1.9;letter-spacing:.03em}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-underline-offset:.25em;transition:opacity .2s}
+a:hover{opacity:.75}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+p+p{margin-top:1rem}
+h1,h2,h3{line-height:1.4;letter-spacing:.06em;font-weight:600}
+h1,h2{font-family:"Yu Mincho","Hiragino Mincho ProN",Georgia,serif}
+h1{font-size:clamp(34px,5vw,64px)}
+h2{font-size:clamp(28px,3.5vw,44px)}
+h3{font-size:clamp(20px,2.2vw,26px)}
+.wrap{width:min(1100px,100% - var(--space)*2);margin-inline:auto}
+.skip{position:absolute;left:16px;top:-100px;background:var(--paper);padding:12px 16px;z-index:99;border-radius:var(--radius);font-size:14px}
+.skip:focus{top:12px}
+
+.demo-bar{background:var(--cream);font-size:13px;padding:8px var(--space);color:var(--muted);letter-spacing:.04em}
+
+.site-header{padding:28px 0;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.brand{font-size:22px;font-weight:650;text-decoration:none;line-height:1.4}
+.brand .en{display:block;font-size:11px;letter-spacing:.16em;font-weight:400;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.nav-main{display:flex;gap:28px;flex-wrap:wrap;font-size:14px;letter-spacing:.05em}
+.nav-main a{text-decoration:none;padding:8px 0;position:relative}
+.nav-main a::after{content:"";position:absolute;bottom:4px;left:0;right:0;height:2px;background:var(--accent);transform:scaleX(0);transition:transform .25s}
+.nav-main a:hover::after{transform:scaleX(1)}
+
+/* ── Hero ── */
+.hero{position:relative;overflow:hidden;background:var(--deep);color:#fff;min-height:70vh;display:flex;align-items:end}
+.hero-img{position:absolute;inset:0}
+.hero-img img{width:100%;height:100%;object-fit:cover;opacity:.5}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,20,12,.15) 0%,rgba(26,20,12,.72) 100%)}
+.hero-content{position:relative;z-index:1;padding-bottom:clamp(48px,8vw,96px)}
+.hero .eyebrow{font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:16px;color:rgba(255,255,255,.8)}
+.hero .lead{max-width:36em;color:rgba(255,255,255,.85);margin-top:20px;font-size:clamp(15px,1.6vw,18px)}
+.hero .cta{display:inline-flex;align-items:center;gap:8px;margin-top:32px;padding:14px 32px;background:#fff;color:var(--ink);font-size:16px;font-weight:600;text-decoration:none;border-radius:var(--radius);transition:background .2s}
+.hero .cta:hover{background:var(--soft);opacity:1}
+
+/* ── Animate on scroll ── */
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-delay{transition-delay:.15s}
+
+@keyframes heroZoom{from{transform:scale(1)}to{transform:scale(1.06)}}
+.hero-img img{animation:heroZoom 18s ease-out forwards}
+
+@media(prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .hero-img img{animation:none}
+}
+
+/* ── Section base ── */
+.section{padding:var(--section-gap) 0}
+.section+.section{border-top:1px solid var(--line)}
+.section-label{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.section-intro{max-width:38em;color:var(--muted);margin-top:16px;font-size:16px}
+
+/* ── Split ── */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:center;margin-top:48px}
+.split-img{border-radius:var(--radius);overflow:hidden;background:var(--soft);aspect-ratio:4/3}
+.split-img img{width:100%;height:100%;object-fit:cover}
+.split-text h3{margin-bottom:16px}
+.split-text p{color:var(--muted)}
+
+/* ── Service cards ── */
+.services{display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px;margin-top:48px}
+.service-card{background:var(--warm);border-radius:var(--radius);padding:clamp(28px,4vw,44px);border:1px solid var(--line);transition:box-shadow .3s}
+.service-card:hover{box-shadow:0 8px 32px rgba(0,0,0,.06)}
+.service-label{font-size:13px;color:var(--muted);letter-spacing:.1em;margin-bottom:12px}
+.service-card h3{margin-bottom:12px}
+.service-card p{color:var(--muted);font-size:15px}
+
+/* ── Illustration slot ── */
+.illust-slot{margin-top:48px}
+.illust-slot img{width:100%;height:auto;display:block;border-radius:var(--radius)}
+
+/* ── Info table ── */
+.info-table{margin:0}
+.info-table>div{display:grid;grid-template-columns:100px 1fr;border-top:1px solid var(--line);padding:16px 0;gap:16px}
+.info-table dt{font-size:14px;color:var(--muted)}
+.info-table dd{margin:0;font-size:16px}
+.fine{font-size:14px;color:var(--muted);margin-top:20px}
+
+/* ── Access layout ── */
+.access-layout{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,6vw,72px);margin-top:48px}
+.access-img{border-radius:var(--radius);overflow:hidden;background:var(--soft);aspect-ratio:4/3}
+.access-img img{width:100%;height:100%;object-fit:cover}
+
+/* ── Contact ── */
+.contact-box{background:var(--soft);border-radius:var(--radius);padding:clamp(32px,5vw,56px);margin-top:48px;text-align:center}
+.contact-box h3{margin-bottom:16px}
+.contact-box p{color:var(--muted);max-width:32em;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 28px;font-size:16px;font-weight:600;text-decoration:none;border-radius:var(--radius);text-align:center;transition:background .2s,box-shadow .2s;border:2px solid var(--accent)}
+.btn-primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn-primary:hover{background:#4a6a2a;opacity:1}
+.btn-secondary{background:transparent;color:var(--accent)}
+.btn-secondary:hover{background:rgba(90,122,58,.06);opacity:1}
+.contact-actions{display:flex;gap:16px;justify-content:center;margin-top:28px;flex-wrap:wrap}
+
+/* ── Footer ── */
+.footer{padding:40px 0 48px;border-top:1px solid var(--line)}
+.footer-title{font-size:16px;font-weight:600;margin-bottom:12px}
+.footer p{font-size:13px;color:var(--muted);max-width:70em}
+.footer-links{margin-top:16px;display:flex;gap:20px;flex-wrap:wrap;font-size:13px}
+.footer-note{margin-top:20px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+
+.mobile-bar{display:none}
+
+/* ── Mobile ── */
+@media(max-width:760px){
+  .wrap{width:calc(100% - 40px)}
+  .site-header{padding:20px 0}
+  .brand{font-size:19px}
+  .nav-main{gap:20px;margin-top:12px;font-size:13px}
+  .hero{min-height:55vh}
+  .split{grid-template-columns:1fr;gap:28px}
+  .split.reverse .split-img{order:-1}
+  .services{grid-template-columns:1fr}
+  .access-layout{grid-template-columns:1fr;gap:28px}
+  .info-table>div{grid-template-columns:80px 1fr;gap:12px}
+  .contact-actions{flex-direction:column;align-items:center}
+  .footer{padding-bottom:100px}
+  .mobile-bar{display:flex;position:fixed;bottom:0;left:0;right:0;padding:12px 20px max(12px,env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line);z-index:10}
+  .mobile-bar .btn{width:100%;min-height:48px;padding:12px}
+}
+@media print{
+  .mobile-bar,.skip,.demo-bar{display:none}
+  .hero{min-height:auto;background:#fff;color:var(--ink)}
+  .hero-img,.hero-overlay{display:none}
+  .hero .lead,.hero .eyebrow{color:var(--ink)}
+  .reveal{opacity:1;transform:none}
+  .section{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<p class="demo-bar">非公式のご提案用デモです。ご注文は公式窓口へお願いいたします。</p>
+
+<header class="wrap site-header">
+  <a class="brand" href="#main"><span class="en">Kuroda Shoji — Noboribetsu Onsen</span>黒田商事</a>
+  <nav class="nav-main" aria-label="ページ内案内">
+    <a href="#wholesale">Wholesale</a>
+    <a href="#retail">Retail</a>
+    <a href="#denen">Cafe</a>
+    <a href="#access">Access</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ━━ Hero ━━ -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-img"><img src="img/hero.jpg" alt="登別温泉の商店街のイメージ" width="1600" height="900"></div>
+  <div class="hero-overlay"></div>
+  <div class="wrap hero-content">
+    <p class="eyebrow">Noboribetsu Onsen, Hokkaido</p>
+    <h1 id="hero-title">温泉街で届ける、<br>新鮮な乳製品。</h1>
+    <p class="lead">登別温泉のホテル・旅館への乳製品の卸から、商店街でのソフトクリーム販売、喫茶田園の運営まで。黒田商事の3つの事業をご案内します。</p>
+    <a class="cta" href="#wholesale">事業案内を見る &darr;</a>
+  </div>
+</section>
+
+<!-- ━━ Wholesale ━━ -->
+<section id="wholesale" class="section" aria-labelledby="wholesale-title">
+  <div class="wrap">
+    <div class="split reveal">
+      <div class="split-img"><img src="img/a.jpg" alt="新鮮な乳製品のイメージ" width="800" height="600"></div>
+      <div class="split-text">
+        <p class="section-label">Wholesale</p>
+        <h2 id="wholesale-title">乳製品の卸</h2>
+        <p>のぼりべつ牛乳をはじめとする乳製品を、登別温泉のホテル・旅館、近隣の商店・飲食店へお届けしています。</p>
+        <p>取扱商品や配送エリアについては、お気軽にお問い合わせください。</p>
+      </div>
+    </div>
+
+    <!-- イラスト差し込み -->
+    <div class="illust-slot reveal reveal-delay">
+      <img src="img/illust.jpg" alt="温泉街の乳製品店を描いたイラスト" width="1200" height="900">
+    </div>
+  </div>
+</section>
+
+<!-- ━━ Retail ━━ -->
+<section id="retail" class="section" aria-labelledby="retail-title">
+  <div class="wrap">
+    <div class="split reverse reveal">
+      <div class="split-text">
+        <p class="section-label">Retail Shop</p>
+        <h2 id="retail-title">温泉街の<br>ソフトクリーム。</h2>
+        <p>登別温泉の商店街で、ソフトクリームや乳飲料を販売しています。観光の合間のひと休みに、地元の牛乳を使った一品をどうぞ。</p>
+      </div>
+      <div class="split-img"><img src="img/b.jpg" alt="ソフトクリームのイメージ" width="800" height="600"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ━━ Kissa Denen ━━ -->
+<section id="denen" class="section" aria-labelledby="denen-title">
+  <div class="wrap">
+    <p class="section-label reveal">Cafe Den'en</p>
+    <h2 id="denen-title" class="reveal">喫茶田園</h2>
+    <p class="section-intro reveal">登別温泉町で営業する喫茶店です。温泉街を散策した後のひと休みにご利用ください。</p>
+
+    <div class="services" style="grid-template-columns:1fr;max-width:600px">
+      <article class="service-card reveal">
+        <dl class="info-table">
+          <div><dt>住所</dt><dd>北海道登別市登別温泉町76</dd></div>
+          <div><dt>電話</dt><dd><a href="tel:0143842049">0143-84-2049</a></dd></div>
+          <div><dt>定休日</dt><dd>不定休</dd></div>
+          <div><dt>営業時間</dt><dd>最新の営業時間は、ご来店前に店舗へ直接ご確認ください。</dd></div>
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ━━ Access ━━ -->
+<section id="access" class="section" aria-labelledby="access-title">
+  <div class="wrap">
+    <p class="section-label reveal">Access</p>
+    <h2 id="access-title" class="reveal">所在地のご案内</h2>
+    <p class="section-intro reveal">登別東ICから車で約10分。法人窓口と喫茶田園は所在地が異なります。</p>
+
+    <div class="access-layout">
+      <div class="access-img reveal"><img src="img/c.jpg" alt="レトロな喫茶店の内装イメージ" width="800" height="600"></div>
+      <div class="reveal reveal-delay">
+        <h3 style="margin-bottom:24px">黒田商事（本社）</h3>
+        <dl class="info-table">
+          <div><dt>住所</dt><dd>〒059-0551<br>北海道登別市登別温泉町60-1</dd></div>
+          <div><dt>電話</dt><dd><a href="tel:0143842410">0143-84-2410</a></dd></div>
+          <div><dt>メール</dt><dd><a href="mailto:kuroda@opal.ocn.ne.jp">kuroda@opal.ocn.ne.jp</a></dd></div>
+        </dl>
+        <p class="fine" style="margin-top:32px"><strong>喫茶田園</strong>：登別温泉町76 ／ TEL <a href="tel:0143842049">0143-84-2049</a></p>
+        <p class="fine"><a href="https://kuroda-shoji.com/" target="_blank" rel="noopener noreferrer">公式サイトを見る</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ━━ Contact ━━ -->
+<section class="section" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div class="contact-box reveal">
+      <p class="section-label">Contact</p>
+      <h3 id="contact-title">お問い合わせ</h3>
+      <p>卸のご相談、店舗についてのお問い合わせは公式窓口へお願いいたします。</p>
+      <div class="contact-actions">
+        <a class="btn btn-primary" href="https://kuroda-shoji.com/" target="_blank" rel="noopener noreferrer">公式サイトを開く</a>
+        <a class="btn btn-secondary" href="tel:0143842410">電話で相談する　0143-84-2410</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap footer">
+  <p class="footer-title">ご提案用のデモページです</p>
+  <p>Moteが公開情報をもとに制作した非公式の構成案です。黒田商事が運営する公式サイトではありません。掲載情報は2026年11月30日の確認内容です。ご利用前に、最新の営業時間・商品・条件を公式サイトでご確認ください。</p>
+  <div class="footer-links">
+    <a href="https://kuroda-shoji.com/" target="_blank" rel="noopener noreferrer">公式サイト</a>
+    <a href="https://kuroda-shoji.com/service/" target="_blank" rel="noopener noreferrer">事業案内</a>
+  </div>
+  <p class="footer-note">写真・イラストはイメージです（実際の店舗・商品の写真ではありません）。</p>
+</footer>
+
+<nav class="mobile-bar" aria-label="お問い合わせへの移動"><a class="btn btn-primary" href="tel:0143842410">電話する</a></nav>
+
+<script>
+(function(){
+  if(!('IntersectionObserver' in window))return;
+  var els=document.querySelectorAll('.reveal');
+  var observer=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}
+    });
+  },{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(el){observer.observe(el)});
+})();
+</script>
+</body>
+</html>
