@@ -27,6 +27,7 @@ header span{font-size:13px;letter-spacing:.1em;opacity:.8}
 @keyframes zoom{from{transform:scale(1)}to{transform:scale(1.08)}}
 .eyebrow{font-size:13px;letter-spacing:.2em;opacity:.85;margin-bottom:24px}
 h1{font-size:clamp(30px,6vw,64px);line-height:1.4;font-weight:700;max-width:16em}
+.nb{display:inline-block}
 .lead{margin-top:28px;max-width:34em;font-size:clamp(15px,1.6vw,18px);opacity:.92}
 .facts{margin-top:48px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid rgba(255,255,255,.5);max-width:820px}
 .facts div{padding:18px 16px 0 0}
@@ -44,12 +45,14 @@ h2{font-size:clamp(24px,3.8vw,40px);line-height:1.5}
 .worries{margin-top:32px;padding:0;list-style:none;border-top:1px solid var(--n8)}
 .worries li{display:grid;grid-template-columns:44px 1fr;padding:14px 0;border-bottom:1px solid var(--n2);font-weight:700}
 .worries i{font-style:normal;font-weight:400;color:var(--n5);font-size:14px}
-.grp{margin-top:64px;display:grid;grid-template-columns:5fr 6fr;gap:clamp(24px,4vw,56px);align-items:start}
-.grp.rev{grid-template-columns:6fr 5fr}.grp.rev .slot{order:2}
+.grp{margin-top:64px}
+.grp-h{margin-bottom:20px}
+.grp .slot.r21{margin-bottom:8px}
+.svc{padding:0;list-style:none;margin-top:20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:28px 20px}
+.svc li{display:grid;gap:4px;align-content:start;border-bottom:1px solid var(--n2);padding-bottom:16px}
+.svc .slot{margin-bottom:10px}
 .grp h3{font-size:clamp(20px,2.6vw,28px)}
 .grp .sub{color:var(--n5);font-size:14px;margin-bottom:8px}
-.svc{padding:0;list-style:none;border-top:1px solid var(--n8);margin-top:12px}
-.svc li{padding:14px 0;border-bottom:1px solid var(--n2);display:grid;gap:2px}
 .svc b{font-size:16px}.svc span{font-size:14px;opacity:.8;line-height:1.7}
 .note{margin-top:14px;font-size:12px;color:var(--n5);line-height:1.8}
 .axis{margin-top:48px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
@@ -72,7 +75,7 @@ footer .split{align-items:start}
 .contact dt{font-size:12px;letter-spacing:.12em;color:#aab4c8}
 footer a{color:#fff;font-size:clamp(15px,2vw,19px);border-bottom:1px solid #fff;text-decoration:none;word-break:break-all}
 footer small.c{display:block;margin-top:56px;color:#aab4c8;font-size:12px}
-@media(max-width:820px){.split,.grp,.grp.rev,.axis{grid-template-columns:1fr}.grp.rev .slot{order:0}.flow{grid-template-columns:1fr 1fr}.facts{grid-template-columns:1fr 1fr}header .wrap{flex-direction:column;gap:2px}}
+@media(max-width:820px){.split,.axis{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr}.facts{grid-template-columns:1fr 1fr}header .wrap{flex-direction:column;gap:2px}}
 /* JS有効時のみ初期非表示。JS無効なら全内容が読める */
 .js .rv{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease}
 .js .rv.sl{transform:translateX(-28px)}
@@ -86,10 +89,10 @@ footer small.c{display:block;margin-top:56px;color:#aab4c8;font-size:12px}
 <main>
 <div class="hero"><figure class="slot " data-slot="hero" aria-hidden="true"><img src="img/hero.jpg" alt=""></figure>
 <div class="wrap">
-<p class="eyebrow rv">北海道・室蘭を拠点に</p>
-<h1 class="rv">WEB制作、SNS、広告。<br>制作から運用まで、Moteがまとめて引き受けます。</h1>
-<p class="lead rv">制作・公開から日々の運用までを一社で担当します。SEO・AEO対策にも取り組みます。</p>
-<div class="facts rv">
+<p class="eyebrow">北海道・室蘭を拠点に</p>
+<h1>WEB制作、SNS、広告。<br>制作から運用まで、Moteがまとめて引き受けます。</h1>
+<p class="lead"><span class="nb">制作・公開から日々の運用までを一社で担当します。</span><span class="nb">SEO・AEO対策にも取り組みます。</span></p>
+<div class="facts">
 <div><div class="big">11<small>施策</small></div><p>BtoB 法人向けの<br>媒体・施策</p></div>
 <div><div class="big">10<small>施策</small></div><p>BtoC 個人向けの<br>媒体・施策</p></div>
 <div><div class="big">5<small>STEP</small></div><p>ご提案から改善までの流れ</p></div>
@@ -107,12 +110,8 @@ footer small.c{display:block;margin-top:56px;color:#aab4c8;font-size:12px}
 <section class="tint"><div class="wrap">
 <p class="en rv">OUR SERVICES</p><h2 class="rv">ご提案できる媒体・施策</h2>
 <p class="sec-lead rv">大切なのは、課題に合わせて組み合わせること。</p>
-<div class="grp"><div class="rv sl"><figure class="slot r32" data-slot="btob" aria-hidden="true"><img src="img/btob.jpg" alt=""></figure></div>
-<div class="rv"><h3>BtoB 法人向け</h3><p class="sub">商談・受注につなげる</p><ul class="svc"><li><b>HPリニューアル</b><span>信頼性・専門性を伝え、問い合わせ導線を改善します。</span></li><li><b>LP制作</b><span>1つのサービスを集中して訴求。広告・DMの受け皿になります。</span></li><li><b>SEO・AEO対策</b><span>検索・AI回答で見つかるよう、専門性の高い情報を整備します。</span></li><li><b>セキュリティ対策</b><span>PHP・CMSを更新し、事業と信用を守る土台をつくります。</span></li><li><b>YouTube・Instagram・TikTok</b><span>事例や技術力を動画で伝え、仕事風景で親近感と信頼をつくります。</span></li><li><b>名刺・パンフレット・チラシ</b><span>展示会・商談後も手元に残り、QRコードでWEBへ誘導します。</span></li><li><b>FAX・メール・郵送DM</b><span>ターゲットに合わせて直接届け、問い合わせへつなげます。</span></li></ul>
-<p class="note">※SEO・AEOは、検索順位やAI回答への掲載を保証するものではありません。<br>※DMは、宛先情報の適切な管理、法令(特定電子メール法など)の遵守、配信停止への対応を前提とします。</p></div></div>
-<div class="grp rev"><div class="rv sl"><figure class="slot r32" data-slot="btoc" aria-hidden="true"><img src="img/btoc.jpg" alt=""></figure></div>
-<div class="rv"><h3>BtoC 個人向け</h3><p class="sub">集客からリピートまで</p><ul class="svc"><li><b>SEO・AEO・MEO対策</b><span>検索・AI回答・地図で見つかり、来店・購入のきっかけに。</span></li><li><b>Google広告</b><span>探している人に“今”届けます。地域やキーワードを絞って配信。</span></li><li><b>HP・ECサイト制作</b><span>スマホで迷わず予約・購入でき、時間や場所を問わず販売できます。</span></li><li><b>SNS運用(Instagram・TikTok)</b><span>写真・動画で魅力を伝え、新規の接点をつくります。</span></li><li><b>インフルエンサーマーケティング</b><span>インフルエンサーが体験を紹介します。</span></li><li><b>公式LINE運用・郵送DM</b><span>クーポン・新着情報を配信し、過去のお客様へ再来店をご案内。</span></li></ul>
-<p class="note">※SEO・AEO・MEOは、検索順位、AI回答への掲載、地図での表示順位を保証するものではありません。<br>※インフルエンサー施策は、広告であることの明示(ステルスマーケティング規制)への対応を前提とします。</p></div></div>
+<div class="grp"><div class="grp-h rv"><h3>BtoB 法人向け</h3><p class="sub">商談・受注につなげる</p></div><div class="rv sl"><figure class="slot r21" data-slot="btob" aria-hidden="true"><img src="img/btob.jpg" alt=""></figure></div><ul class="svc"><li><figure class="slot r32" data-slot="btob-1" aria-hidden="true"><img src="img/btob-1.jpg" alt=""></figure><b>HPリニューアル</b><span>信頼性・専門性を伝え、問い合わせ導線を改善します。</span></li><li><figure class="slot r32" data-slot="btob-2" aria-hidden="true"><img src="img/btob-2.jpg" alt=""></figure><b>LP制作</b><span>1つのサービスを集中して訴求。広告・DMの受け皿になります。</span></li><li><figure class="slot r32" data-slot="btob-3" aria-hidden="true"><img src="img/btob-3.jpg" alt=""></figure><b>SEO・AEO対策</b><span>検索・AI回答で見つかるよう、専門性の高い情報を整備します。</span></li><li><figure class="slot r32" data-slot="btob-4" aria-hidden="true"><img src="img/btob-4.jpg" alt=""></figure><b>セキュリティ対策</b><span>PHP・CMSを更新し、事業と信用を守る土台をつくります。</span></li><li><figure class="slot r32" data-slot="btob-5" aria-hidden="true"><img src="img/btob-5.jpg" alt=""></figure><b>YouTube・Instagram・TikTok</b><span>事例や技術力を動画で伝え、仕事風景で親近感と信頼をつくります。</span></li><li><figure class="slot r32" data-slot="btob-6" aria-hidden="true"><img src="img/btob-6.jpg" alt=""></figure><b>名刺・パンフレット・チラシ</b><span>展示会・商談後も手元に残り、QRコードでWEBへ誘導します。</span></li><li><figure class="slot r32" data-slot="btob-7" aria-hidden="true"><img src="img/btob-7.jpg" alt=""></figure><b>FAX・メール・郵送DM</b><span>ターゲットに合わせて直接届け、問い合わせへつなげます。</span></li></ul><p class="note">※SEO・AEOは、検索順位やAI回答への掲載を保証するものではありません。<br>※DMは、宛先情報の適切な管理、法令(特定電子メール法など)の遵守、配信停止への対応を前提とします。</p></div>
+<div class="grp"><div class="grp-h rv"><h3>BtoC 個人向け</h3><p class="sub">集客からリピートまで</p></div><div class="rv sl"><figure class="slot r21" data-slot="btoc" aria-hidden="true"><img src="img/btoc.jpg" alt=""></figure></div><ul class="svc"><li><figure class="slot r32" data-slot="btoc-1" aria-hidden="true"><img src="img/btoc-1.jpg" alt=""></figure><b>SEO・AEO・MEO対策</b><span>検索・AI回答・地図で見つかり、来店・購入のきっかけに。</span></li><li><figure class="slot r32" data-slot="btoc-2" aria-hidden="true"><img src="img/btoc-2.jpg" alt=""></figure><b>Google広告</b><span>探している人に“今”届けます。地域やキーワードを絞って配信。</span></li><li><figure class="slot r32" data-slot="btoc-3" aria-hidden="true"><img src="img/btoc-3.jpg" alt=""></figure><b>HP・ECサイト制作</b><span>スマホで迷わず予約・購入でき、時間や場所を問わず販売できます。</span></li><li><figure class="slot r32" data-slot="btoc-4" aria-hidden="true"><img src="img/btoc-4.jpg" alt=""></figure><b>SNS運用(Instagram・TikTok)</b><span>写真・動画で魅力を伝え、新規の接点をつくります。</span></li><li><figure class="slot r32" data-slot="btoc-5" aria-hidden="true"><img src="img/btoc-5.jpg" alt=""></figure><b>インフルエンサーマーケティング</b><span>インフルエンサーが体験を紹介します。</span></li><li><figure class="slot r32" data-slot="btoc-6" aria-hidden="true"><img src="img/btoc-6.jpg" alt=""></figure><b>公式LINE運用・郵送DM</b><span>クーポン・新着情報を配信し、過去のお客様へ再来店をご案内。</span></li></ul><p class="note">※SEO・AEO・MEOは、検索順位、AI回答への掲載、地図での表示順位を保証するものではありません。<br>※インフルエンサー施策は、広告であることの明示(ステルスマーケティング規制)への対応を前提とします。</p></div>
 </div></section>
 
 <section class="dark"><div class="wrap">
