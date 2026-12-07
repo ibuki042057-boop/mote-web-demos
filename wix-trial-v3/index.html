@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mote | 北海道・室蘭を拠点に、売上につながる仕組みをつくる</title>
+<meta name="description" content="Moteは北海道・室蘭を拠点に、WEBサイト制作からSNS、広告、営業支援ツールまで、目的と課題に合わせてご提案します。">
+<style>
+:root{--n9:#0b1a33;--n8:#14284b;--n7:#22406e;--n5:#5a7099;--n2:#c9d3e4;--n1:#eef1f6;--pad:clamp(20px,6vw,96px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;color:var(--n8);line-height:1.9;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--pad)}
+header{position:absolute;top:0;left:0;right:0;z-index:5;padding:24px 0;color:#fff}
+header .wrap{display:flex;justify-content:space-between;align-items:baseline}
+.logo{font-weight:700;letter-spacing:.14em;font-size:20px}
+header span{font-size:13px;letter-spacing:.1em;opacity:.8}
+/* image slots: 画像未差し替え時は濃淡のグラデーション。画像は background-image か <img> で差し替え */
+.slot{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--n7),var(--n9));display:flex;align-items:flex-end;padding:14px 16px;color:rgba(255,255,255,.55);font-size:11px;letter-spacing:.12em;background-size:cover;background-position:center}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.r169{aspect-ratio:16/9}.r32{aspect-ratio:3/2}.r45{aspect-ratio:4/5}.r21{aspect-ratio:21/9}.r11{aspect-ratio:1/1}
+.hero{position:relative;min-height:min(92vh,820px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--n9)}
+.hero .slot{position:absolute;inset:0;aspect-ratio:auto;padding:0;animation:zoom 22s ease-out both}
+.hero .slot span{position:absolute;right:16px;bottom:12px}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(11,26,51,.88),rgba(11,26,51,.35) 70%)}
+.hero .wrap{position:relative;z-index:2;padding-top:140px;padding-bottom:clamp(48px,8vw,96px)}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.08)}}
+.eyebrow{font-size:13px;letter-spacing:.2em;opacity:.85;margin-bottom:24px}
+h1{font-size:clamp(30px,6vw,64px);line-height:1.4;font-weight:700;max-width:16em}
+.lead{margin-top:28px;max-width:34em;font-size:clamp(15px,1.6vw,18px);opacity:.92}
+.facts{margin-top:48px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid rgba(255,255,255,.5);max-width:820px}
+.facts div{padding:18px 16px 0 0}
+.big{font-size:clamp(34px,5vw,56px);font-weight:700;line-height:1.1;letter-spacing:.02em}
+.big small{font-size:.38em;margin-left:4px;font-weight:400}
+.facts p{margin-top:6px;font-size:12px;letter-spacing:.08em;opacity:.85;line-height:1.6}
+section{padding:clamp(64px,10vw,128px) 0}
+.dark{background:var(--n8);color:#fff}
+.tint{background:var(--n1)}
+.en{font-size:12px;letter-spacing:.24em;color:var(--n5);margin-bottom:12px}
+.dark .en{color:var(--n2)}
+h2{font-size:clamp(24px,3.8vw,40px);line-height:1.5}
+.sec-lead{margin-top:16px;max-width:38em;opacity:.85}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.worries{margin-top:32px;padding:0;list-style:none;border-top:1px solid var(--n8)}
+.worries li{display:grid;grid-template-columns:44px 1fr;padding:14px 0;border-bottom:1px solid var(--n2);font-weight:700}
+.worries i{font-style:normal;font-weight:400;color:var(--n5);font-size:14px}
+.grp{margin-top:64px;display:grid;grid-template-columns:5fr 6fr;gap:clamp(24px,4vw,56px);align-items:start}
+.grp.rev{grid-template-columns:6fr 5fr}.grp.rev .slot{order:2}
+.grp h3{font-size:clamp(20px,2.6vw,28px)}
+.grp .sub{color:var(--n5);font-size:14px;margin-bottom:8px}
+.svc{padding:0;list-style:none;border-top:1px solid var(--n8);margin-top:12px}
+.svc li{padding:14px 0;border-bottom:1px solid var(--n2);display:grid;gap:2px}
+.svc b{font-size:16px}.svc span{font-size:14px;opacity:.8;line-height:1.7}
+.note{margin-top:14px;font-size:12px;color:var(--n5);line-height:1.8}
+.axis{margin-top:48px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
+.axis article{background:rgba(255,255,255,.07);border-top:1px solid #fff;padding:0 0 22px}
+.axis .slot{background:linear-gradient(135deg,var(--n7),var(--n9))}
+.axis h3{padding:18px 20px 0;font-size:18px}.axis p{padding:8px 20px 0;font-size:14px;opacity:.85;line-height:1.8}
+.flow{margin-top:48px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.flow li b{display:block;margin-top:12px;font-size:15px;line-height:1.7}
+.flow .n{display:block;font-size:12px;letter-spacing:.14em;color:var(--n5);margin-top:10px}
+.concl{position:relative;color:#fff;overflow:hidden;padding:0}
+.concl .slot{position:absolute;inset:0;aspect-ratio:auto}
+.concl::after{content:"";position:absolute;inset:0;background:rgba(11,26,51,.72)}
+.concl .wrap{position:relative;z-index:2;padding-top:clamp(80px,12vw,160px);padding-bottom:clamp(80px,12vw,160px)}
+.concl p{font-size:clamp(22px,3.8vw,40px);line-height:1.6;font-weight:700;max-width:20em}
+.concl small{display:block;margin-top:20px;font-size:15px;max-width:38em;opacity:.9}
+footer{background:var(--n9);color:#fff;padding:72px 0 40px}
+footer .split{align-items:start}
+.contact{margin-top:24px;display:grid;gap:10px}
+.contact div{display:grid;grid-template-columns:64px 1fr;gap:8px;align-items:baseline}
+.contact dt{font-size:12px;letter-spacing:.12em;color:#aab4c8}
+footer a{color:#fff;font-size:clamp(15px,2vw,19px);border-bottom:1px solid #fff;text-decoration:none;word-break:break-all}
+footer small.c{display:block;margin-top:56px;color:#aab4c8;font-size:12px}
+@media(max-width:820px){.split,.grp,.grp.rev,.axis{grid-template-columns:1fr}.grp.rev .slot{order:0}.flow{grid-template-columns:1fr 1fr}.facts{grid-template-columns:1fr 1fr}header .wrap{flex-direction:column;gap:2px}}
+/* JS有効時のみ初期非表示。JS無効なら全内容が読める */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease}
+.js .rv.sl{transform:translateX(-28px)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.hero .slot{animation:none}}
+</style>
+<script>document.documentElement.className+=" js"</script>
+</head>
+<body>
+<header><div class="wrap"><div class="logo">Mote</div><span>北海道・室蘭</span></div></header>
+<main>
+<div class="hero"><figure class="slot " data-slot="hero" aria-hidden="true"><img src="img/hero.jpg" alt=""></figure>
+<div class="wrap">
+<p class="eyebrow rv">北海道・室蘭を拠点に</p>
+<h1 class="rv">WEB制作、SNS、広告。<br>制作から運用まで、Moteがまとめて引き受けます。</h1>
+<p class="lead rv">制作・公開から日々の運用までを一社で担当します。SEO・AEO対策にも取り組みます。</p>
+<div class="facts rv">
+<div><div class="big">11<small>施策</small></div><p>BtoB 法人向けの<br>媒体・施策</p></div>
+<div><div class="big">10<small>施策</small></div><p>BtoC 個人向けの<br>媒体・施策</p></div>
+<div><div class="big">5<small>STEP</small></div><p>ご提案から改善までの流れ</p></div>
+<div><div class="big">6<small>つ</small></div><p>よくあるお悩みに<br>合わせてご提案</p></div>
+</div>
+</div></div>
+
+<section><div class="wrap split">
+<div><p class="en rv">CHALLENGES</p><h2 class="rv">こんなお悩みはありませんか？</h2>
+<ul class="worries rv"><li><i>01</i>新規顧客が増えない</li><li><i>02</i>WEBから問い合わせが来ない</li><li><i>03</i>SNSが売上につながらない</li><li><i>04</i>広告の効果がわからない</li><li><i>05</i>リピーターが増えない</li><li><i>06</i>営業を効率化したい</li></ul>
+<p class="sec-lead rv">課題に合わせた媒体の選定と、媒体同士の連携が重要です。</p></div>
+<div class="rv sl"><figure class="slot r45" data-slot="worry" aria-hidden="true"><img src="img/worry.jpg" alt=""></figure></div>
+</div></section>
+
+<section class="tint"><div class="wrap">
+<p class="en rv">OUR SERVICES</p><h2 class="rv">ご提案できる媒体・施策</h2>
+<p class="sec-lead rv">大切なのは、課題に合わせて組み合わせること。</p>
+<div class="grp"><div class="rv sl"><figure class="slot r32" data-slot="btob" aria-hidden="true"><img src="img/btob.jpg" alt=""></figure></div>
+<div class="rv"><h3>BtoB 法人向け</h3><p class="sub">商談・受注につなげる</p><ul class="svc"><li><b>HPリニューアル</b><span>信頼性・専門性を伝え、問い合わせ導線を改善します。</span></li><li><b>LP制作</b><span>1つのサービスを集中して訴求。広告・DMの受け皿になります。</span></li><li><b>SEO・AEO対策</b><span>検索・AI回答で見つかるよう、専門性の高い情報を整備します。</span></li><li><b>セキュリティ対策</b><span>PHP・CMSを更新し、事業と信用を守る土台をつくります。</span></li><li><b>YouTube・Instagram・TikTok</b><span>事例や技術力を動画で伝え、仕事風景で親近感と信頼をつくります。</span></li><li><b>名刺・パンフレット・チラシ</b><span>展示会・商談後も手元に残り、QRコードでWEBへ誘導します。</span></li><li><b>FAX・メール・郵送DM</b><span>ターゲットに合わせて直接届け、問い合わせへつなげます。</span></li></ul>
+<p class="note">※SEO・AEOは、検索順位やAI回答への掲載を保証するものではありません。<br>※DMは、宛先情報の適切な管理、法令(特定電子メール法など)の遵守、配信停止への対応を前提とします。</p></div></div>
+<div class="grp rev"><div class="rv sl"><figure class="slot r32" data-slot="btoc" aria-hidden="true"><img src="img/btoc.jpg" alt=""></figure></div>
+<div class="rv"><h3>BtoC 個人向け</h3><p class="sub">集客からリピートまで</p><ul class="svc"><li><b>SEO・AEO・MEO対策</b><span>検索・AI回答・地図で見つかり、来店・購入のきっかけに。</span></li><li><b>Google広告</b><span>探している人に“今”届けます。地域やキーワードを絞って配信。</span></li><li><b>HP・ECサイト制作</b><span>スマホで迷わず予約・購入でき、時間や場所を問わず販売できます。</span></li><li><b>SNS運用(Instagram・TikTok)</b><span>写真・動画で魅力を伝え、新規の接点をつくります。</span></li><li><b>インフルエンサーマーケティング</b><span>インフルエンサーが体験を紹介します。</span></li><li><b>公式LINE運用・郵送DM</b><span>クーポン・新着情報を配信し、過去のお客様へ再来店をご案内。</span></li></ul>
+<p class="note">※SEO・AEO・MEOは、検索順位、AI回答への掲載、地図での表示順位を保証するものではありません。<br>※インフルエンサー施策は、広告であることの明示(ステルスマーケティング規制)への対応を前提とします。</p></div></div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+<p class="en rv">BY APPROACH</p><h2 class="rv">施策の種類で見る：広告と運用は、別の施策です</h2>
+<p class="sec-lead rv">BtoB・BtoCの分類とは別に、「広告」「運用」「制作」の軸でもご覧いただけます。Instagram・TikTokは、BtoB・BtoCのどちらでも課題に合わせて活用します。広告と運用は別の施策として、それぞれ選べます。</p>
+<div class="axis">
+<article class="rv"><figure class="slot r32" data-slot="axis-ad" aria-hidden="true"><img src="img/axis-ad.jpg" alt=""></figure><h3>広告</h3><p>Google広告、インフルエンサーマーケティング(広告であることの明示が前提)。探している人、興味を持ちそうな人へ届けます。</p></article>
+<article class="rv"><figure class="slot r32" data-slot="axis-ops" aria-hidden="true"><img src="img/axis-ops.jpg" alt=""></figure><h3>運用</h3><p>Instagram・TikTokなどのSNS運用、YouTube、公式LINE運用。写真・動画で魅力を伝え続けます。</p></article>
+<article class="rv"><figure class="slot r32" data-slot="axis-build" aria-hidden="true"><img src="img/axis-build.jpg" alt=""></figure><h3>制作・整備</h3><p>HP・LP・ECサイト制作、SEO・AEO・MEO対策、名刺・パンフレット・チラシ、DM。受け皿と土台をつくります。</p></article>
+</div></div></section>
+
+<section><div class="wrap">
+<p class="en rv">OUR PROCESS</p><h2 class="rv">ご提案から改善までの流れ</h2>
+<ol class="flow">
+<li class="rv"><span class="n">STEP 01</span><figure class="slot r11" data-slot="flow-1" aria-hidden="true"><img src="img/flow-1.jpg" alt=""></figure><b>現状分析・ヒアリング</b></li>
+<li class="rv"><span class="n">STEP 02</span><figure class="slot r11" data-slot="flow-2" aria-hidden="true"><img src="img/flow-2.jpg" alt=""></figure><b>課題の整理・目標設定</b></li>
+<li class="rv"><span class="n">STEP 03</span><figure class="slot r11" data-slot="flow-3" aria-hidden="true"><img src="img/flow-3.jpg" alt=""></figure><b>媒体と施策の選定</b></li>
+<li class="rv"><span class="n">STEP 04</span><figure class="slot r11" data-slot="flow-4" aria-hidden="true"><img src="img/flow-4.jpg" alt=""></figure><b>制作・運用・施策の実施</b></li>
+<li class="rv"><span class="n">STEP 05</span><figure class="slot r11" data-slot="flow-5" aria-hidden="true"><img src="img/flow-5.jpg" alt=""></figure><b>効果測定と改善提案</b></li></ol>
+<p class="sec-lead rv">効果を確認しながら、改善をくり返します。</p>
+</div></section>
+
+<section class="concl"><figure class="slot " data-slot="closing" aria-hidden="true"><img src="img/closing.jpg" alt=""></figure><div class="wrap"><p class="rv">必要なのは、媒体を増やすことではなく、<br>売上につながる仕組みをつくること。</p><small class="rv">WEBサイト制作からSNS、広告、営業支援ツールまで、目的と課題に合わせてご提案します。まずは現状の課題整理から、お気軽にご相談ください。</small></div></section>
+</main>
+<footer><div class="wrap">
+<div class="split"><div><h2 class="rv">お問い合わせ</h2>
+<dl class="contact rv"><div><dt>TEL</dt><dd><a href="tel:08093204520">080-9320-4520</a></dd></div><div><dt>MAIL</dt><dd><a href="mailto:ibuki042057@gmail.com">ibuki042057@gmail.com</a></dd></div><div><dt>WEB</dt><dd><a href="https://www.mote-hokkaido.com/">https://www.mote-hokkaido.com/</a></dd></div></dl></div>
+<div class="rv"><figure class="slot r169" data-slot="footer" aria-hidden="true"><img src="img/footer.jpg" alt=""></figure></div></div>
+<small class="c">&copy; Mote</small>
+</div></footer>
+<script>
+(function(){var els=document.querySelectorAll(".rv");
+if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12});
+els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>
