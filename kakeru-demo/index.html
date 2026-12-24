@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>翔興業｜一般土木・解体・足場・除雪</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --color-bg:#f5f6f4;
+  --color-text:#1e2328;
+  --color-muted:#6b7280;
+  --color-accent:#2d5a3d;
+  --color-accent-light:#e8f0eb;
+  --color-white:#fff;
+  --font-sans:"Helvetica Neue",Arial,"Hiragino Kaku Gothic ProN","Hiragino Sans",Meiryo,sans-serif;
+  --font-serif:"Georgia","Hiragino Mincho ProN","Yu Mincho",serif;
+  --max-w:1080px;
+}
+html{font-size:16px;scroll-behavior:smooth}
+body{font-family:var(--font-sans);color:var(--color-text);background:var(--color-bg);line-height:1.8;-webkit-font-smoothing:antialiased}
+
+.hero{position:relative;height:88vh;min-height:480px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.hero__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:heroZoom 18s ease-out forwards}
+@keyframes heroZoom{from{transform:scale(1.06)}to{transform:scale(1)}}
+.hero__overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,35,40,.2) 0%,rgba(30,35,40,.6) 100%)}
+.hero__content{position:relative;text-align:center;color:var(--color-white);padding:0 1.5rem}
+.hero__label{font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;opacity:.85;margin-bottom:.75rem}
+.hero__title{font-family:var(--font-serif);font-size:clamp(1.75rem,5vw,3.2rem);font-weight:400;line-height:1.35;margin-bottom:1rem}
+.hero__sub{font-size:1rem;opacity:.88;font-weight:300}
+
+section{padding:5rem 1.5rem}
+.section-inner{max-width:var(--max-w);margin:0 auto}
+.section-label{font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--color-accent);margin-bottom:.5rem}
+.section-heading{font-family:var(--font-serif);font-size:clamp(1.4rem,3.5vw,2.2rem);font-weight:400;line-height:1.4;margin-bottom:2rem}
+
+.row{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;margin-bottom:4rem}
+.row--reverse .row__media{order:2}
+.row__media{position:relative;border-radius:6px;overflow:hidden;aspect-ratio:4/3;background:var(--color-accent-light)}
+.row__media img{width:100%;height:100%;object-fit:cover;display:block}
+.row__illust-slot{position:absolute;bottom:.75rem;right:.75rem;width:72px;height:72px;border-radius:50%;background:var(--color-white);opacity:.85;display:flex;align-items:center;justify-content:center;font-size:.6rem;color:var(--color-muted);text-align:center;line-height:1.2}
+.row__body h3{font-family:var(--font-serif);font-size:1.25rem;font-weight:400;margin-bottom:1rem}
+.row__body p{color:var(--color-muted);margin-bottom:.75rem;font-size:.95rem}
+
+.services{background:var(--color-white);padding:5rem 1.5rem}
+.service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;max-width:var(--max-w);margin:0 auto}
+.service-card{border:1px solid #dde3df;border-radius:8px;padding:1.75rem;text-align:center}
+.service-card__icon{font-size:1.5rem;margin-bottom:.75rem;color:var(--color-accent)}
+.service-card__name{font-family:var(--font-serif);font-size:1.05rem;margin-bottom:.5rem}
+.service-card__desc{font-size:.8rem;color:var(--color-muted);line-height:1.6}
+
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;max-width:var(--max-w);margin:0 auto}
+.info-item{margin-bottom:1.25rem}
+.info-item dt{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--color-accent);margin-bottom:.25rem}
+.info-item dd{font-size:.95rem}
+
+footer{background:var(--color-text);color:rgba(255,255,255,.65);text-align:center;padding:3rem 1.5rem;font-size:.8rem;line-height:1.9}
+footer strong{color:rgba(255,255,255,.9);font-weight:500}
+
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s ease,transform .7s ease}
+.reveal--visible{opacity:1;transform:translateY(0)}
+
+@media(max-width:720px){
+  .row{grid-template-columns:1fr;gap:2rem}
+  .row--reverse .row__media{order:0}
+  .info-grid{grid-template-columns:1fr}
+  .service-grid{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+  section{padding:3.5rem 1.25rem}
+}
+</style>
+</head>
+<body>
+
+<!-- Hero -->
+<section class="hero">
+  <img class="hero__img" src="img/hero.jpg" alt="土木工事イメージ">
+  <div class="hero__overlay"></div>
+  <div class="hero__content">
+    <p class="hero__label">Civil Engineering &amp; More</p>
+    <h1 class="hero__title">この工程も、<br>まとめて頼める。</h1>
+    <p class="hero__sub">翔興業｜登別市｜一般土木・解体・足場・設備・除雪</p>
+  </div>
+</section>
+
+<!-- Introduction -->
+<section>
+  <div class="section-inner reveal">
+    <p class="section-label">About</p>
+    <h2 class="section-heading">土木から除雪まで、<br>ワンストップで対応。</h2>
+    <p style="color:var(--color-muted);max-width:640px;font-size:.95rem">
+      翔興業は、一般土木工事をはじめ解体・足場・設備工事・機械メンテナンス・除雪まで幅広く対応しています。胆振地方を中心に、複数の工程をまとめてご依頼いただけます。
+    </p>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services">
+  <div class="section-inner" style="text-align:center;margin-bottom:3rem">
+    <p class="section-label">Services</p>
+    <h2 class="section-heading reveal">対応工種</h2>
+  </div>
+  <div class="service-grid">
+    <div class="service-card reveal">
+      <div class="service-card__icon">&#9881;</div>
+      <p class="service-card__name">一般土木工事</p>
+      <p class="service-card__desc">舗装・外装・外構など土木工事全般</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-card__icon">&#9874;</div>
+      <p class="service-card__name">解体一式工事</p>
+      <p class="service-card__desc">建物の解体工事一式</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-card__icon">&#9651;</div>
+      <p class="service-card__name">足場架設工事</p>
+      <p class="service-card__desc">各種建設現場の足場組立</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-card__icon">&#9879;</div>
+      <p class="service-card__name">一般設備工事</p>
+      <p class="service-card__desc">設備の据付・配管など</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-card__icon">&#8635;</div>
+      <p class="service-card__name">機械メンテナンス</p>
+      <p class="service-card__desc">仕上げ工作業を含む機械整備</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-card__icon">&#10052;</div>
+      <p class="service-card__name">除雪作業</p>
+      <p class="service-card__desc">冬季の道路・敷地除排雪</p>
+    </div>
+  </div>
+</section>
+
+<!-- Row 1: Civil Engineering -->
+<section>
+  <div class="section-inner">
+    <div class="row reveal">
+      <div class="row__media">
+        <img src="img/a.jpg" alt="解体工事イメージ">
+      </div>
+      <div class="row__body">
+        <p class="section-label">Demolition &amp; Earth Work</p>
+        <h3>土木から解体まで一貫対応</h3>
+        <p>一般土木の舗装・外構工事に加え、解体一式工事にも対応。複数の工程を分離発注する手間を減らし、まとめてご相談いただけます。</p>
+      </div>
+    </div>
+    <div class="row row--reverse reveal">
+      <div class="row__media">
+        <img src="img/b.jpg" alt="足場架設イメージ">
+      </div>
+      <div class="row__body">
+        <p class="section-label">Scaffolding &amp; Equipment</p>
+        <h3>足場・設備工事もカバー</h3>
+        <p>足場架設工事から一般設備工事、機械メンテナンス・仕上げ工作業まで。現場の状況に合わせた柔軟な対応が可能です。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Wide image -->
+<section>
+  <div class="section-inner reveal">
+    <div class="row__media" style="max-width:720px;margin:0 auto;aspect-ratio:16/9">
+      <img src="img/c.jpg" alt="雪のある工事現場のイメージ">
+    </div>
+    <p style="text-align:center;margin-top:1.5rem;color:var(--color-muted);font-size:.9rem">
+      冬季の除雪作業にも対応。胆振地方を中心に、道内各地でのご依頼を承ります。
+    </p>
+  </div>
+</section>
+
+<!-- Info -->
+<section>
+  <div class="section-inner">
+    <p class="section-label">Company</p>
+    <h2 class="section-heading reveal">会社概要</h2>
+    <div class="info-grid reveal">
+      <div>
+        <div class="info-item">
+          <dt>Company Name</dt>
+          <dd>翔興業</dd>
+        </div>
+        <div class="info-item">
+          <dt>Representative</dt>
+          <dd>杉渕 浩太郎</dd>
+        </div>
+        <div class="info-item">
+          <dt>Address</dt>
+          <dd>〒059-0011 北海道登別市常磐町4-22-26</dd>
+        </div>
+        <div class="info-item">
+          <dt>Founded</dt>
+          <dd>令和2年（2020年）4月</dd>
+        </div>
+      </div>
+      <div>
+        <div class="info-item">
+          <dt>Phone</dt>
+          <dd>090-6262-8368</dd>
+        </div>
+        <div class="info-item">
+          <dt>Email</dt>
+          <dd>info@kakeru-kougyo.com</dd>
+        </div>
+        <div class="info-item">
+          <dt>Service Area</dt>
+          <dd>胆振地方を中心に道内・道外</dd>
+        </div>
+        <div class="info-item">
+          <dt>Access</dt>
+          <dd>JR幌別駅から車で約7分</dd>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p><strong>翔興業</strong></p>
+  <p>〒059-0011 北海道登別市常磐町4-22-26 ／ TEL 090-6262-8368</p>
+  <p style="margin-top:1.5rem;font-size:.7rem;opacity:.6">
+    このページはMoteが作成した提案用デモです。掲載内容は公開情報に基づきますが、最新情報は公式サイトにてご確認ください。<br>
+    写真・イラストはイメージです（実際の現場・設備の写真ではありません）。<br>
+    写真はイメージです（実際の店舗・商品の写真ではありません）
+  </p>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){
+    for(var i=0;i<els.length;i++) els[i].classList.add('reveal--visible');
+    return;
+  }
+  var obs=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('reveal--visible');obs.unobserve(e.target)}
+    });
+  },{threshold:0.15});
+  els.forEach(function(el){obs.observe(el)});
+})();
+</script>
+</body>
+</html>

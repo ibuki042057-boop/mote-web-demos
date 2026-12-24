@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>株式会社望月製麺所｜北海道産小麦の麺を登別から</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --color-bg:#faf8f5;
+  --color-text:#2e2820;
+  --color-muted:#7a7068;
+  --color-accent:#b34a28;
+  --color-accent-light:#faf0ea;
+  --color-white:#fff;
+  --font-sans:"Helvetica Neue",Arial,"Hiragino Kaku Gothic ProN","Hiragino Sans",Meiryo,sans-serif;
+  --font-serif:"Georgia","Hiragino Mincho ProN","Yu Mincho",serif;
+  --max-w:1080px;
+}
+html{font-size:16px;scroll-behavior:smooth}
+body{font-family:var(--font-sans);color:var(--color-text);background:var(--color-bg);line-height:1.8;-webkit-font-smoothing:antialiased}
+
+.hero{position:relative;height:88vh;min-height:480px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.hero__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:heroZoom 18s ease-out forwards}
+@keyframes heroZoom{from{transform:scale(1.06)}to{transform:scale(1)}}
+.hero__overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(46,40,32,.15) 0%,rgba(46,40,32,.55) 100%)}
+.hero__content{position:relative;text-align:center;color:var(--color-white);padding:0 1.5rem}
+.hero__label{font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;opacity:.85;margin-bottom:.75rem}
+.hero__title{font-family:var(--font-serif);font-size:clamp(1.75rem,5vw,3.2rem);font-weight:400;line-height:1.35;margin-bottom:1rem}
+.hero__sub{font-size:1rem;opacity:.88;font-weight:300}
+
+section{padding:5rem 1.5rem}
+.section-inner{max-width:var(--max-w);margin:0 auto}
+.section-label{font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--color-accent);margin-bottom:.5rem}
+.section-heading{font-family:var(--font-serif);font-size:clamp(1.4rem,3.5vw,2.2rem);font-weight:400;line-height:1.4;margin-bottom:2rem}
+
+.row{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;margin-bottom:4rem}
+.row--reverse .row__media{order:2}
+.row__media{position:relative;border-radius:6px;overflow:hidden;aspect-ratio:4/3;background:var(--color-accent-light)}
+.row__media img{width:100%;height:100%;object-fit:cover;display:block}
+.row__illust-slot{position:absolute;bottom:.75rem;right:.75rem;width:72px;height:72px;border-radius:50%;background:var(--color-white);opacity:.85;display:flex;align-items:center;justify-content:center;font-size:.6rem;color:var(--color-muted);text-align:center;line-height:1.2}
+.row__body h3{font-family:var(--font-serif);font-size:1.25rem;font-weight:400;margin-bottom:1rem}
+.row__body p{color:var(--color-muted);margin-bottom:.75rem;font-size:.95rem}
+
+.steps{background:var(--color-white);padding:5rem 1.5rem}
+.step-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2rem;max-width:var(--max-w);margin:0 auto}
+.step-card{text-align:center;padding:2rem 1.5rem}
+.step-card__num{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;border:2px solid var(--color-accent);color:var(--color-accent);font-family:var(--font-serif);font-size:1.1rem;margin-bottom:1rem}
+.step-card__title{font-family:var(--font-serif);font-size:1.05rem;margin-bottom:.5rem}
+.step-card__desc{font-size:.85rem;color:var(--color-muted);line-height:1.6}
+
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;max-width:var(--max-w);margin:0 auto}
+.info-item{margin-bottom:1.25rem}
+.info-item dt{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--color-accent);margin-bottom:.25rem}
+.info-item dd{font-size:.95rem}
+
+footer{background:var(--color-text);color:rgba(255,255,255,.65);text-align:center;padding:3rem 1.5rem;font-size:.8rem;line-height:1.9}
+footer strong{color:rgba(255,255,255,.9);font-weight:500}
+
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s ease,transform .7s ease}
+.reveal--visible{opacity:1;transform:translateY(0)}
+
+@media(max-width:720px){
+  .row{grid-template-columns:1fr;gap:2rem}
+  .row--reverse .row__media{order:0}
+  .info-grid{grid-template-columns:1fr}
+  section{padding:3.5rem 1.25rem}
+}
+</style>
+</head>
+<body>
+
+<!-- Hero -->
+<section class="hero">
+  <img class="hero__img" src="img/hero.jpg" alt="鍋料理イメージ">
+  <div class="hero__overlay"></div>
+  <div class="hero__content">
+    <p class="hero__label">Hokkaido Noodles</p>
+    <h1 class="hero__title">この冬、鍋に<br>麺を入れよう。</h1>
+    <p class="hero__sub">株式会社望月製麺所｜登別から届く北海道産小麦の麺</p>
+  </div>
+</section>
+
+<!-- Introduction -->
+<section>
+  <div class="section-inner reveal">
+    <p class="section-label">About</p>
+    <h2 class="section-heading">創業1958年、登別の製麺所。</h2>
+    <p style="color:var(--color-muted);max-width:640px;font-size:.95rem">
+      株式会社望月製麺所は、昭和33年の創業以来、北海道登別市でラーメン・うどん・そばの製造販売を手がけてきました。「北海道産小麦の美味しさを全国へ」を掲げ、公式通販でのお取り寄せも受け付けています。
+    </p>
+  </div>
+</section>
+
+<!-- Row 1: Nabe Ramen -->
+<section>
+  <div class="section-inner">
+    <div class="row reveal">
+      <div class="row__media">
+        <img src="img/a.jpg" alt="鍋用煮込みラーメン調理イメージ">
+      </div>
+      <div class="row__body">
+        <p class="section-label">Nabe Ramen</p>
+        <h3>鍋つゆに、生のまま入れるだけ</h3>
+        <p>冬季限定の「鍋用煮込みラーメン」は、鍋つゆに生のまま入れられる製麺所ならではの一品。煮込むほどにスープが麺に絡み、鍋の〆にも最適です。</p>
+      </div>
+    </div>
+    <div class="row row--reverse reveal">
+      <div class="row__media">
+        <img src="img/b.jpg" alt="麺のイメージ">
+      </div>
+      <div class="row__body">
+        <p class="section-label">Factory</p>
+        <h3>登別の自社工場でつくる麺</h3>
+        <p>ラーメン・うどん・そば・皮類を自社工場で製造。北海道産小麦の風味を活かした麺づくりを、創業以来60年以上にわたって続けています。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Steps -->
+<section class="steps">
+  <div class="section-inner" style="text-align:center;margin-bottom:3rem">
+    <p class="section-label">How to Order</p>
+    <h2 class="section-heading reveal">ご注文の流れ</h2>
+  </div>
+  <div class="step-grid">
+    <div class="step-card reveal">
+      <div class="step-card__num">1</div>
+      <p class="step-card__title">公式通販で商品を選ぶ</p>
+      <p class="step-card__desc">公式オンラインショップから、お好みの商品をお選びください。</p>
+    </div>
+    <div class="step-card reveal">
+      <div class="step-card__num">2</div>
+      <p class="step-card__title">ご注文・お届け</p>
+      <p class="step-card__desc">ご注文後、登別の工場から全国へお届けします。</p>
+    </div>
+    <div class="step-card reveal">
+      <div class="step-card__num">3</div>
+      <p class="step-card__title">ご自宅で調理</p>
+      <p class="step-card__desc">届いた麺を、ご家庭の鍋やお料理でお楽しみください。</p>
+    </div>
+  </div>
+</section>
+
+<!-- Wide image -->
+<section>
+  <div class="section-inner reveal">
+    <div class="row__media" style="max-width:720px;margin:0 auto;aspect-ratio:16/9">
+      <img src="img/c.jpg" alt="鍋料理の完成イメージ">
+    </div>
+  </div>
+</section>
+
+<!-- Info -->
+<section>
+  <div class="section-inner">
+    <p class="section-label">Company</p>
+    <h2 class="section-heading reveal">会社概要</h2>
+    <div class="info-grid reveal">
+      <div>
+        <div class="info-item">
+          <dt>Company Name</dt>
+          <dd>株式会社望月製麺所</dd>
+        </div>
+        <div class="info-item">
+          <dt>Address</dt>
+          <dd>北海道登別市新栄町1番地14</dd>
+        </div>
+        <div class="info-item">
+          <dt>Phone</dt>
+          <dd>0143-85-2236</dd>
+        </div>
+        <div class="info-item">
+          <dt>Email</dt>
+          <dd>info@mochizuki-seimen.com</dd>
+        </div>
+      </div>
+      <div>
+        <div class="info-item">
+          <dt>Inquiry Hours</dt>
+          <dd>月〜土 9:00〜16:00</dd>
+        </div>
+        <div class="info-item">
+          <dt>Founded</dt>
+          <dd>昭和33年（1958年）4月</dd>
+        </div>
+        <div class="info-item">
+          <dt>Business</dt>
+          <dd>ラーメン・うどん・そば・皮類の製造販売</dd>
+        </div>
+        <div class="info-item">
+          <dt>Online Shop</dt>
+          <dd>mochizuki-seimen.shop</dd>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p><strong>株式会社望月製麺所</strong></p>
+  <p>北海道登別市新栄町1番地14 ／ TEL 0143-85-2236</p>
+  <p style="margin-top:1.5rem;font-size:.7rem;opacity:.6">
+    このページはMoteが作成した提案用デモです。掲載内容は公開情報に基づきますが、最新の商品情報・価格は公式通販にてご確認ください。<br>
+    写真・イラストはイメージです（実際の商品・工場の写真ではありません）。<br>
+    写真はイメージです（実際の店舗・商品の写真ではありません）
+  </p>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){
+    for(var i=0;i<els.length;i++) els[i].classList.add('reveal--visible');
+    return;
+  }
+  var obs=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('reveal--visible');obs.unobserve(e.target)}
+    });
+  },{threshold:0.15});
+  els.forEach(function(el){obs.observe(el)});
+})();
+</script>
+</body>
+</html>

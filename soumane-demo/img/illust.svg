@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="住宅と書類を描いたイラスト">
+<rect width="1200" height="900" fill="#e9eef5"/>
+<circle cx="980" cy="170" r="90" fill="#cfdcee"/>
+<path d="M0 760 L1200 760 L1200 900 L0 900 Z" fill="#d7e0ec"/>
+<g><path d="M180 520 L430 300 L680 520 Z" fill="#33506e"/>
+<rect x="250" y="520" width="360" height="240" fill="#f7f9fc"/>
+<rect x="395" y="620" width="80" height="140" fill="#33506e"/>
+<rect x="290" y="570" width="70" height="70" fill="#b9cadd"/><rect x="505" y="570" width="70" height="70" fill="#b9cadd"/></g>
+<g><rect x="700" y="330" width="330" height="430" rx="14" fill="#ffffff"/>
+<rect x="745" y="395" width="240" height="18" rx="9" fill="#33506e"/>
+<rect x="745" y="445" width="240" height="12" rx="6" fill="#b9cadd"/>
+<rect x="745" y="480" width="190" height="12" rx="6" fill="#b9cadd"/>
+<path d="M745 680 L820 610 L885 645 L985 545" fill="none" stroke="#b07d3c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="820" cy="610" r="13" fill="#b07d3c"/><circle cx="985" cy="545" r="13" fill="#b07d3c"/></g>
+</svg>
