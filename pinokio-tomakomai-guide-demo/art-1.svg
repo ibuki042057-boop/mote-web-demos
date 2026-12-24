@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="630" viewBox="0 0 900 630"><title>明るい保育室の床に積んだ家の形の積み木</title><rect width="900" height="630" fill="#f3d7c3"/><path d="M0 0h634L310 470H0" fill="#f9e8d9"/><path fill="#fff7eb" d="M59 0H301L173 192H0V80ZM335 0H538L410 192H207ZM0 217H156L18 425H0ZM188 217H393L252 425H47Z"/><path d="M0 435L900 387V630H0" fill="#e4a684"/><path d="M456 410L846 389L620 630H201Z" fill="#f4c2a1"/><g fill="#b35a39" opacity=".54"><ellipse cx="426" cy="503" rx="340" ry="34"/><ellipse cx="580" cy="568" rx="167" ry="18"/></g>
+<g stroke="#8e3820" stroke-width="3" stroke-linejoin="round">
+<path fill="#ffefda" d="M245 495V324H497V495H423V437A52 52 0 0 0 319 437V495Z"/><path fill="#c66943" d="M497 495L551 457V295L497 324Z"/><path fill="#dc8860" d="M245 324L300 295H551L497 324Z"/>
+<rect x="273" y="182" width="189" height="125" rx="5" fill="#e88453"/><path fill="#b55330" d="M462 182L506 167V283L462 307Z"/><path fill="#ba4620" d="M242 182L368 60L492 182Z"/><path fill="#e8976a" d="M368 60L410 52L533 167L492 182Z"/>
+<circle cx="368" cy="245" r="36" fill="#fff2db"/><path d="M337 246q10 19 30 0t32 0" stroke-width="5" fill="none"/>
+<g fill="#ffecd6"><rect x="567" y="294" width="120" height="171"/><ellipse cx="627" cy="293" rx="60" ry="20" fill="#d9825f"/><path d="M567 461q60 37 120 0"/></g>
+<circle cx="624" cy="217" r="64" fill="#b84820"/><path d="M584 209q7-28 35-35" fill="none" stroke="#ffe6d2" stroke-width="8" stroke-linecap="round"/>
+<path fill="#f2ad7d" d="M102 411L164 314L224 411V502H102Z"/><path fill="#c65930" d="M102 411H224L164 314Z"/>
+<g transform="translate(397 484)"><path d="M0 0H170L205 -21H35Z" fill="#fde3cd"/><path d="M0 0H170V74H0Z" fill="#b14621"/><path d="M170 0L205 -21V47L170 74Z" fill="#95391c"/><path d="M22 22H148M22 47H104" stroke="#e69165" stroke-width="6"/></g>
+<circle cx="727" cy="493" r="73" fill="#ffebd2"/><path fill="#c75e36" d="M655 493q73-57 144 0q-72 57-144 0"/><path d="M654 493h145" fill="none"/>
+</g></svg>
